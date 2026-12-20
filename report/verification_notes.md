@@ -189,3 +189,7 @@ The 86% / κ = 0.85 figures therefore belong to the AI-assisted coding with rese
 ## 12. AI declaration wording (20 December 2026)
 
 On the researcher's instruction, the sentence about the unused AI-generated validation draft was replaced in `report/report_revised.tex` with: "The author manually coded the 100-question validation sample without access to the proposed topic assignments." The full record, including the unused draft, remains in decisions log C11. No other report content was changed.
+
+## 13. Repository URL (20 December 2026)
+
+The repository was published at https://github.com/chiachenlu/qag-parliamentary-attention. Its URL replaced the `[GitHub URL]` placeholder in `report/report_revised.tex`; no other report content changed. The PDF recompiles with the same layout (6 pages; the references start on page 5). The earlier drafts (`main.tex`, `policy_report.tex`, `report_draft.md`) and the author's source text (`report_revised.md`) keep their placeholders as historical versions.
