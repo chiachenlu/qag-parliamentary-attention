@@ -185,3 +185,7 @@ The 86% / κ = 0.85 figures therefore belong to the AI-assisted coding with rese
 - **Bouma 2009 verified** against the scanned table of contents of the proceedings, held by the Deutsche Nationalbibliothek (https://d-nb.info/994608144/04; record found by ISBN 978-3-8233-6511-2 through DNB SRU). The paper starts on p. 31 and the next paper on p. 41, so the pages are 31–40. Volume details are from the same record and Open Library: *Von der Form zur Bedeutung: Texte automatisch verarbeiten / From Form to Meaning: Processing Texts Automatically*, Proceedings of the Biennial GSCL Conference 2009, ed. Chiarcos, Eckart de Castilho and Stede, Gunter Narr, Tübingen. The red note was removed and the publisher, place, editors and ISBN were added.
 - **AI declaration**, on the researcher's instruction: the models are now named, Claude Code (Claude Opus 5.5) and ChatGPT (GPT-6.2), and "verification of official sources" and "assessment of data redistribution licences" were added to the list of assisted activities. The red note on model versions was removed. No other wording was changed.
 - **Still a placeholder:** the GitHub URL.
+
+## 12. AI declaration wording (20 December 2026)
+
+On the researcher's instruction, the sentence about the unused AI-generated validation draft was replaced in `report/report_revised.tex` with: "The author manually coded the 100-question validation sample without access to the proposed topic assignments." The full record, including the unused draft, remains in decisions log C11. No other report content was changed.
