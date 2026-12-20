@@ -92,7 +92,8 @@ def main() -> None:
         if sha256(p) != manifest[rel]["sha256"]:
             raise SystemExit(f"{rel} does not match the checksum in data/source_manifest.csv")
 
-    tar = tarfile.open(fileobj=io.BytesIO(git("archive", "--format=tar", "HEAD")))
+    # core.autocrlf=false: keep the exact repository bytes (no CRLF conversion on Windows)
+    tar = tarfile.open(fileobj=io.BytesIO(git("-c", "core.autocrlf=false", "archive", "--format=tar", "HEAD")))
     members = [m for m in tar.getmembers() if m.isfile()]
     names = {m.name for m in members}
     missing = DRAFTS - names
