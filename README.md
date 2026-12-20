@@ -143,7 +143,9 @@ No account, API key or credential is needed.
   19 December 2026", in `data/raw/ATTRIBUTION.md`.
 - **CHES 2019, Ipsos and Ipsos/CEVIPOF survey reports:** no licence allowing redistribution was found (CHES gives only
   a citation request; the Ipsos legal notice is contradictory; the CEVIPOF terms page was unreachable). They are not
-  redistributed: download them as above and cite them.
+  redistributed: download them as above and cite them. For the same reason, the four tables `src/09` derives from them
+  (`outputs/tables/ownership_evidence_*.csv`) are not in the repository, and the notebook's two stored outputs that
+  displayed the CHES and Ipsos tables are replaced by a note; run `src/09` after downloading the sources to recreate them.
 - `data/raw/surveys/fondapol_presidentielle_de_crises_avril2022.pdf` was downloaded by hand during exploration and is not
   used by any script; it is listed in the manifest for completeness only and is not redistributed (all rights reserved).
 

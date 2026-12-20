@@ -37,6 +37,10 @@ desktop.ini
 *.log
 
 # --- files that are not part of the project ----------------------------------------
+# derived tables of CHES and survey figures (src/09): not redistributed; regenerate after downloading the sources
+outputs/tables/ownership_evidence_*.csv
+# local copy of the executed notebook with the survey tables displayed
+notebooks/project_full_outputs.ipynb
 # the author's note of intent: kept locally, not part of the repository or the submission
 Note of Intent*.pdf
 # submission archives built by tools/make_submission_zip.py

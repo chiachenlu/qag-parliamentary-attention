@@ -76,6 +76,8 @@ The 2 hand corrections, each with the evidence. This is the only manual data inp
 `outputs/tables/validation_results.md` (summary) and `validation_scored.csv` (one row per question: proposed and coder codes, `strict`, `lenient`, `strict_s6`) come from `src/08`.
 
 ## `outputs/tables/ownership_evidence_*.csv` (from `src/09`)
+Not in the public repository (the source figures are not redistributed); `src/09` recreates them once the CHES and survey files are downloaded.
+
 | File | Content |
 |---|---|
 | `_ches2019.csv` | CHES 2019 French parties mapped to 16th-legislature groups: salience (0–10) and positions |
