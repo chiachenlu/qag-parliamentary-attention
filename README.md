@@ -153,5 +153,11 @@ No account, API key or credential is needed.
 ```bash
 .venv/Scripts/python tools/make_submission_zip.py
 ```
-writes `dist/finalproject_submission.zip`: every file tracked by Git, plus the two Assemblée nationale archives and
-their attribution file. It never adds the CHES or survey files, the virtual environment or any git-ignored file.
+writes `dist/ChiachenLu_QAG_Parliamentary_Attention.zip` (instructor's convention `group_projecttitle.zip`), with
+no wrapper folder. At its root are `report.pdf` (the compiled `report/build/report_revised.pdf`) and `video.mp4`
+(the presentation video, kept out of Git). It also holds every file of the current commit, taken with `git archive HEAD`,
+except the earlier report drafts (`report/main.tex`, `report/report_draft.md`, `report/policy_report.tex`,
+`report/report_revised.md`, `docs/report_outline.md`), plus the two Assemblée nationale archives and their
+attribution file. It never adds the CHES or survey files, the derived survey tables, the virtual environment or any
+other git-ignored file, and it refuses to build if tracked files have uncommitted changes or the PDF is older than
+its source.
