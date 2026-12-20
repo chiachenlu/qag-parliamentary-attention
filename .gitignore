@@ -44,3 +44,5 @@ Note of Intent*.pdf
 # submission archives built by tools/make_submission_zip.py
 dist/
 *.zip
+# LaTeX build output (PDF and intermediates; rebuild from report/main.tex)
+report/build/

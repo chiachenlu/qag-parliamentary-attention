@@ -227,7 +227,8 @@ def fig_heatmap(r: np.ndarray, o: np.ndarray, path: Path) -> None:
                         color="white" if abs(r[gx, tx]) >= 4.5 else INK)
     for g, t, _ in PAIRS:
         gx, tx = GROUP_ORDER.index(g), TOPIC_ORDER.index(t)
-        ax.add_patch(plt.Rectangle((tx - .5, gx - .5), 1, 1, fill=False, edgecolor=INK, linewidth=1.4))
+        # zorder above the white cell grid (zorder 1.5), which otherwise hides the boxes
+        ax.add_patch(plt.Rectangle((tx - .5, gx - .5), 1, 1, fill=False, edgecolor=INK, linewidth=1.4, zorder=3))
     cb = fig.colorbar(im, ax=ax, fraction=0.025, pad=0.01)
     cb.set_label("Adjusted residual (clipped at ±6)", fontsize=7.5, color=INK2)
     cb.ax.tick_params(labelsize=7, colors=INK2)

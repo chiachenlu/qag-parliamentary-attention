@@ -9,7 +9,7 @@ Full design: [docs/research_plan.md](docs/research_plan.md) · decisions and exc
 
 ## Status
 - Data, classification (rules R1–R4), validation (κ = 0.85), RQ1, RQ2, supplementary LDA and the CAP–LDA robustness check: **done and approved**.
-- Final report: outline in [docs/report_outline.md](docs/report_outline.md); the draft is in progress and not yet in the repository.
+- Final report: **draft under review**, not yet shortened. ACM LaTeX source [report/main.tex](report/main.tex) with [report/references.bib](report/references.bib); first Markdown draft [report/report_draft.md](report/report_draft.md); checks of rules, references and wording in [report/verification_notes.md](report/verification_notes.md). Outline: [docs/report_outline.md](docs/report_outline.md).
 
 ## Tested environment
 Tested with **Python 3.13.17 on Windows 11** with the exact package versions pinned in [requirements.txt](requirements.txt)
@@ -80,7 +80,8 @@ finalproject/
 │   ├── figures/
 │   ├── lda/            # LDA model selection, selected model, topic-word and doc-topic matrices
 │   └── tables/         # every result table (rq1_*, rq2_*, lda_*, validation_*, quality_report.md)
-├── report/             # final report (ACM format, 4–5 pages; added when final)
+├── report/             # report draft: main.tex + references.bib (ACM sigconf), report_draft.md, verification_notes.md
+│                       # compile: tectonic -X compile report/main.tex --outdir report/build (build/ is git-ignored)
 └── tools/              # make_submission_zip.py
 ```
 
