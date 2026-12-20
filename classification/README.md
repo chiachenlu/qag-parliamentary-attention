@@ -82,7 +82,7 @@ These moves, all decided on codebook grounds and with no group results, take **t
 | `is_pension` | S3: flag (title mentions "retraite" or rubrique "retraites …") | 115 flagged |
 
 ## Validation results
-AI-assisted blind coding with researcher review (not independent human coding): strict agreement **86%** (95% CI 79–92%), lenient 91%, Cohen's κ **0.85** (0.77–0.91). Full table: `outputs/tables/validation_results.md`. The scheme was not changed in response.
+Manual blind coding by the researcher (single coder; an AI-generated coding was explored but not used; decisions log C11): strict agreement **86%** (95% CI 79–92%), lenient 91%, Cohen's κ **0.85** (0.77–0.91). Full table: `outputs/tables/validation_results.md`. The scheme was not changed in response.
 
 ## Point 5 in your review: blind validation
 See `validation/README.md`. 100 questions drawn with seed 20240609 (95 rubrique-coded, 5 question-level). Rubrique, proposed topic and group are hidden, and party names in the texts are masked.

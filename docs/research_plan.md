@@ -76,7 +76,7 @@ Figures order and colour the groups by status (majority, government partner, opp
 `docs/lda_preprocessing_proposal.md`. spaCy 3.8 with `fr_core_news_sm` 3.8.0 is installed in `.venv`.
 
 ### 4.7 Validation of the classification (reported in §2 of the report)
-AI-assisted blind coding of 100 random questions with researcher review of the 34 uncertain cases: strict agreement 86% (95% CI 79–92%), lenient 91%, κ = 0.85 (0.77–0.91). The report states that this is not independent human coding. It also states that topic 12 is the least reliable category in the sample, so the conclusions for the RN–12 and LR–12 pairs are checked against S6.
+Manual blind coding of 100 random questions by the researcher, who then re-reviewed the 34 medium- or low-confidence cases: strict agreement 86% (95% CI 79–92%), lenient 91%, κ = 0.85 (0.77–0.91). With a single coder this is not inter-coder reliability. (Corrected 20 Dec 2026, decisions log C11; earlier wording: "AI-assisted blind coding … not independent human coding".) It also states that topic 12 is the least reliable category in the sample, so the conclusions for the RN–12 and LR–12 pairs are checked against S6.
 
 ## 5. Sensitivity analyses (one appendix table: does each conclusion hold?)
 

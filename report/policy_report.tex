@@ -1,0 +1,212 @@
+% Policy report, revised to the instructor's structure (title/abstract, introduction, data and method,
+% results, limitations, policy takeaway). The detailed draft is kept in report/main.tex and
+% report/report_draft.md; moved details are in docs/report_supplement.md.
+% Every number comes from outputs/ (file named in a comment where it first appears).
+% Compile from report/:  tectonic -X compile policy_report.tex --outdir build
+%   or: pdflatex policy_report && bibtex policy_report && pdflatex policy_report && pdflatex policy_report
+\documentclass[sigconf,nonacm]{acmart}
+
+\usepackage{graphicx}
+\graphicspath{{../outputs/figures/report/}{../outputs/figures/}}
+\usepackage{xcolor}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\emergencystretch=1.5em
+% Notes for the author; remove all of them before submission.
+\newcommand{\authornotetext}[1]{\textcolor{red}{[#1]}}
+
+\citestyle{acmauthoryear}
+\setcopyright{none}
+\settopmatter{printacmref=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+
+\begin{document}
+
+\title{A Shared Agenda, Selectively Emphasised}
+\subtitle{What 1,926 French Questions au Gouvernement Reveal about Party Attention, and Why the Measure Matters}
+
+\author{Chia-chen Lu}
+\affiliation{%
+  \institution{Sciences Po}
+  \city{Paris}
+  \country{France}}
+
+\begin{abstract}
+Weekly televised \emph{Questions au Gouvernement} (QAG) are the French National Assembly's most visible instrument for holding the government to account. We collect and clean all 1,926 QAG asked by the ten parliamentary groups of the 16th legislature (2022--2024) from the Assembly's open data, classify them into 20 policy topics derived from the Comparative Agendas Project (CAP; validation $\kappa = 0.85$), and use a topic model (LDA) as an exploratory alternative measure. Three findings emerge. First, groups share a broad agenda: small groups spread their questions as widely as large ones (no evidence of a size effect, exact $p = 0.31$), and group differences, although significant, are modest (Cramér's $V = 0.16$ against 0.10 under a no-association baseline). Second, groups differentiate through selective emphasis: four of eleven pre-specified owner--issue pairs hold after multiple-testing correction, led by the Ecologists on the environment ($+13.5$ percentage points) and the RN on immigration ($+7.6$). Third, whether the left bloc shares an agenda depends on the measure: not with CAP topics ($p = 0.12$), but yes with LDA topics ($p = 0.024$ and $0.005$, exploratory). Monitoring tools that summarise parliamentary attention should therefore report how their topics are defined.
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+<concept>
+<concept_id>10010405.10010455</concept_id>
+<concept_desc>Applied computing~Law, social and behavioral sciences</concept_desc>
+<concept_significance>500</concept_significance>
+</concept>
+</ccs2012>
+\end{CCSXML}
+\ccsdesc[500]{Applied computing~Law, social and behavioral sciences}
+\keywords{parliamentary questions, issue emphasis, agenda-setting, topic models, open government data}
+
+\maketitle
+
+% =====================================================================
+\section{Introduction}
+
+\paragraph{Policy context.} Under Article~48 of the Constitution, at least one sitting a week is reserved for members' questions to the government~\cite{anConstitution}. In the National Assembly these \emph{Questions au Gouvernement} (QAG) are spontaneous and televised~\cite{anReglement,anFiche63}, which makes them the most public test of what each parliamentary group wants the government to answer for. The Règlement (art.~133) gives the opposition at least half of each week's questions and every group at least one question per sitting~\cite{anReglement}; in the 16th legislature there were 28 questions a week, two-thirds of them from opposition groups~\cite{anFiche63}. Within its share, each group chooses the issues. Parliamentary monitoring and public dashboards summarise this activity by topic. This report asks what the topics of QAG reveal about party attention, and how much the answer depends on how topics are measured.
+
+\paragraph{Research questions and hypotheses.} Two expectations motivate the analysis. Niche parties are defined by competing on a few issues~\cite{wagner2012,meguid2005}; extending this to group size (our assumption), small groups with few members might concentrate their attention. Issue-ownership theory expects parties to emphasise the issues on which voters see them as competent~\cite{petrocik1996,budge1983}, and parliamentary questions reflect the issues a party cares about~\cite{vliegenthart2011,greenpedersen2010}. We distinguish \emph{issue emphasis}, the share of a group's questions on an issue (what we measure), from \emph{issue ownership}, voters' perception of the party most competent on it (measured before the legislature, from surveys)~\cite{walgrave2012}.
+
+\begin{description}
+\item[RQ1 (exploratory)] Do smaller parliamentary groups have lower topic entropy in their QAG than larger groups? \textbf{H1:} smaller groups concentrate their questions on fewer policy topics, so their topic entropy is lower.
+\item[RQ2] Does the distribution of QAG topics differ across groups? \textbf{H2a:} topic distributions differ significantly across groups. \textbf{H2b:} groups give a larger share of their questions to the issues they own (11 owner--topic pairs specified in advance). \textbf{H2c:} the average topic distance between left-wing groups (LFI, SOC, ECOLO, GDR) is smaller than between left-wing and other groups.
+\end{description}
+
+The confirmatory tests are H2a, H2b and H2c with the CAP measure. RQ1, all sensitivity analyses and all LDA results are exploratory.
+
+% =====================================================================
+\section{Data and method}
+
+\paragraph{Data collection.} All data are public. The Assembly's open-data portal provides the QAG file (author, the author's group on the day, official subject heading or \emph{rubrique}, full transcript) and the AMO file of members, groups and memberships for the 16th legislature~\cite{anOpenData}; they are joined on the member and group identifiers. Prior issue ownership comes from the 2019 Chapel Hill Expert Survey~\cite{ches2019,jolly2022}, an Ipsos survey for France Inter (18--19 January 2022, $n = 1{,}067$)~\cite{ipsos2022} and the French Election Study, wave~12 (3--6 June 2022, $n = 10{,}826$)~\cite{enef2022}, all measured before the legislature. A download script records the SHA-256 checksum of every source file.
+
+\paragraph{Cleaning and exclusions.} Table~\ref{tab:cleaning} documents every exclusion and correction. No question identifier or text is duplicated, and no retained question lacks a group, date, text or topic. We exclude the 14 questions by non-attached members, who do not form a group, leaving \textbf{1,926 questions by 573 members of ten groups} (13~July 2022 to 6~June 2024; median 28 questions per week over 71 weeks, consistent with the Assembly's figure). The member's own words are extracted from the transcript; stage directions are identified by their wording, which repaired 12 questions truncated by faulty markup in the source. Group size is the number of seats on 29~June 2022; groups above the median (39.5 seats) are \emph{large}: RE (172), RN (89), LFI (75), LR (62), DEM (48); the others are \emph{small}: SOC (31), HOR (30), ECOLO (23), GDR (22), LIOT (16).
+
+\begin{table}
+\caption{Data cleaning: exclusions, missing values and corrections.}
+\label{tab:cleaning}
+\small
+\begin{tabular}{L{0.62\columnwidth}r}
+\toprule
+Step & Questions \\
+\midrule
+Official QAG file, 16th legislature & 1,940 \\
+\quad duplicate identifiers / duplicate texts & 0 / 0 \\
+\quad excluded: asked by non-attached members (NI)$^{a}$ & $-14$ \\
+\textbf{Analysed} (573 members, 10 groups) & \textbf{1,926} \\
+\midrule
+Author corrected (contradicted by the transcript) & 2 \\
+Questioner taken from the record (no floor line in transcript) & 5 \\
+Missing rubrique, coded from title and text (rule R3) & 12 \\
+Missing group, date, text or topic & 0 \\
+Recorded group differs from AMO membership that day & 0 \\
+Truncated by source markup, text recovered & 12 \\
+Placeholder summary field (all 27 records of 21~June 2023) & not used \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\raggedright\footnotesize
+$^{a}$ 4 of the 14 were by members of a group recorded as NI; they are reassigned in sensitivity check S5. Source: \texttt{outputs/tables/quality\_report.md}; details in \texttt{docs/report\_supplement.md}.
+\end{table}
+
+\paragraph{Primary measure: CAP topics.} Each question is mapped to one of \textbf{20 policy topics} based on the Comparative Agendas Project codebook~\cite{baumgartner2019}, using four explicit rules applied in order (rubrique label; modal substance of ambiguous rubriques; question-level coding for the \emph{outre-mer} rubrique and missing rubriques; a title rule for the institutional status of territories) and no case-by-case corrections: 1,802 questions are coded from their rubrique, 121 at question level and 3 by the title rule. \textbf{Validation.} A blind random sample of 100 questions was coded from title and text only. The coding was \textbf{AI-assisted with researcher review, not independent human coding}: an AI model proposed codes and confidence levels, and the researcher reviewed all 34 uncertain cases. Agreement is 86\% (95\% bootstrap CI 79--92\%) and Cohen's $\kappa = 0.85$ (0.77--0.91)~\cite{cohen1960}; among topics with at least five sample questions, the weakest is law and crime (10 of 16).
+
+\paragraph{Alternative measure: LDA (exploratory).} We fit Latent Dirichlet Allocation~\cite{blei2003} with scikit-learn to the members' texts, lemmatised with spaCy (nouns, proper nouns and adjectives; stopwords and parliamentary formulas removed; 3,818 lemmas). Because LDA is unsupervised and has no ground truth, it is evaluated in four ways, all fixed before any group-level result was computed. (i) \emph{Internal quality:} for $K \in \{10,15,20,25,30\}$, five seeds each, topic coherence (NPMI of the top words~\cite{bouma2009,lau2014}) and stability (mean similarity of matched topics across seeds); the rule ``best mean rank of the two'' selects $K = 15$ (coherence 0.152, the highest; stability 0.667, second). (ii) \emph{External validity}~\cite{grimmer2013}: agreement with the validated CAP codes is moderate, normalised mutual information 0.44 against 0.03 with shuffled codes, adjusted Rand index 0.30. (iii) \emph{Interpretability:} topics were labelled from their top words and example questions. (iv) \emph{Model sensitivity:} the H1 and H2c tests are repeated in all 25 fits of the grid.
+
+\paragraph{Statistical methods.} \textbf{H1:} Shannon entropy over topics~\cite{boydstun2014}, computed on random samples of 100 questions per group (2,000 draws) so that groups asking fewer questions are not penalised; exact one-sided tests over all 252 splits into five small and five large groups and all $10!$ orderings (Spearman's $\rho$). \textbf{H2a:} Pearson's $\chi^2$ with group labels permuted \emph{within ISO weeks} ($B = 10{,}000$), which holds each week's news agenda fixed; effect size Cramér's $V$, compared with its value under that null. \textbf{H2b:} for each pair, the group's share against the \emph{pooled share of all questions} (percentage points) and the adjusted residual~\cite{haberman1973}, with one-sided within-week permutation $p$-values and a Holm correction across the 11 pairs~\cite{holm1979}. \textbf{H2c:} Jensen--Shannon distances between group topic distributions~\cite{lin1991,endres2003}; $D$ = mean left--other distance minus mean left--left distance, compared exactly with all 210 possible sets of four groups; a bootstrap of questions gives its 95\% interval. Sensitivity checks (overseas questions as one topic, S1; pensions excluded, S3; alternative codes, S6; a law-and-crime diagnostic) are descriptive; their full results are in the supplement.
+
+\paragraph{Reproducibility.} The pipeline consists of 16 Python scripts and a Jupyter notebook~\cite{kluyver2016}. It uses pandas~\cite{mckinney2010}, NumPy~\cite{harris2020}, SciPy~\cite{virtanen2020}, scikit-learn~\cite{pedregosa2011}, spaCy~\cite{honnibal2020}, matplotlib~\cite{hunter2007} and pypdf~\cite{pypdf}, with pinned versions (Python 3.13) and fixed seeds. Rebuilt from the raw data in a clean environment, scripts 01--15 reproduced every result table byte for byte; script 16 only redraws the report figures from those tables.
+
+% =====================================================================
+\section{Results}
+
+\subsection{Finding 1: groups share a broad policy agenda (H1, H2a)}
+
+Every group spreads its questions widely: 12.4 (ECOLO) to 14.7 (DEM) effective topics out of 20 (Figure~\ref{fig:entropy}). \textbf{H1 is not supported (exploratory):} large groups' entropy exceeds small groups' by only 0.023 bits (exact $p = 0.31$; Spearman's $\rho = 0.09$, $p = 0.41$), and the result is the same with LDA topics ($p = 0.42$ and $0.28$). With ten groups the test has little power, so this is no evidence of a size effect, not evidence of its absence. Small groups do ask far more questions per seat (4.4--8.4 against 2.0--3.7), consistent with the allocation rules above. Where small groups look concentrated, it is on territory rather than policy: coding all overseas questions as one topic (S1) makes small groups less diverse ($p = 0.008$), because 29\% of GDR's, 18\% of LIOT's and 12\% of SOC's questions concern overseas territories, against at most 5\% for other groups.
+
+\begin{figure}
+\centering
+\includegraphics[width=\columnwidth]{fig1_entropy_by_size.png}
+\caption{Topic entropy by group size (CAP, $n = 1{,}926$). Bars show the 2.5--97.5\% range over 2,000 samples of 100 questions (sampling variability, not a confidence interval for the group).}
+\label{fig:entropy}
+\end{figure}
+
+\textbf{H2a is supported, but the differences are modest (confirmatory).} Topic distributions differ across groups ($\chi^2 = 464.4$, df $= 171$, within-week permutation $p = 0.0001$, the smallest attainable), in every specification. Yet Cramér's $V = 0.16$, against 0.10 expected without any association between group and topic; with LDA topics, 0.17 against 0.08. Most of the agenda is common ground.
+
+\subsection{Finding 2: differentiation through selective issue emphasis (H2b)}
+
+\textbf{Four of the eleven pre-specified pairs hold after Holm correction (confirmatory; Figure~\ref{fig:pairs}).} ECOLO puts 19.0\% of its 137 questions on the environment against 5.5\% of all questions ($+13.5$ points; 26 questions against 7.5 expected; Holm $p = 0.001$). The RN puts 10.8\% of its 277 questions on immigration against 3.3\% ($+7.6$ points; 30 against 9.1; Holm $p = 0.001$). GDR ($+7.7$ points, Holm $p = 0.017$) and SOC ($+7.1$ points, Holm $p = 0.030$) emphasise social welfare. The seven other pairs, including RN--law and crime ($+4.3$ points, Holm $p = 0.097$), are not significant. The pairs that hold are concentrated among those with stronger prior evidence: two of three ``strong'' pairs and none of four ``weak'' ones. With eleven pairs this is a pattern, not a test.
+
+\begin{figure}
+\centering
+\includegraphics[width=\columnwidth]{fig2_ownership_pairs.png}
+\caption{Extra emphasis of each group on the issue it is expected to own (CAP, primary coding). Baseline: the share of the topic in all 1,926 questions.}
+\label{fig:pairs}
+\end{figure}
+
+\textbf{The emphasis is often narrower than the policy domain (exploratory).} The GDR and SOC welfare results disappear when the 115 pension questions are excluded (S3; Holm $p = 1.0$ for both), and LDA, which isolates a pension-reform topic, finds that LFI, GDR and SOC all emphasise it (Holm $p \le 0.008$), although LFI shows no emphasis on welfare as a whole. The left's welfare emphasis is an emphasis on the 2023 pension reform. Similarly, the RN pair on law and crime becomes significant under narrower definitions (the law-and-crime diagnostic, Holm $p = 0.012$; alternative codes, $0.001$; the LDA policing topic, $+5.7$ points, $0.002$), suggesting an emphasis on policing and public order rather than the whole domain, which also covers violence against women and children. Because law and crime is the least reliable CAP topic, this qualifies, but does not overturn, the confirmatory result. ECOLO--environment and RN--immigration hold in every specification.
+
+\subsection{Finding 3: agenda similarity depends on how attention is measured (H2c)}
+
+\textbf{With CAP topics, the left bloc is not unusually close (confirmatory).} The mean distance among the four left groups (0.287) is below their mean distance to the other groups (0.323), but $D = 0.037$ (95\% bootstrap interval $-0.011$ to 0.065), and 25 of the 210 possible four-group sets are tighter (exact $p = 0.12$; Figure~\ref{fig:leftbloc}). \textbf{With LDA topics it is (exploratory):} with dominant topics the left--left and left--other means are 0.256 and 0.317 ($D = 0.062$, rank 5 of 210, $p = 0.024$); with full topic probabilities they are 0.176 and 0.238 ($D = 0.062$, rank 1, $p = 0.005$, the smallest attainable). The two $D$ values coincide to three decimals, but probability-based distances are smaller overall (mean of all pairs 0.223 against 0.304), so the gap is relatively larger. The LDA result holds in 24 of the 25 fits with probabilities and 16 of 25 with dominant topics; these are refits on the same texts, not independent replications.
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.78\textwidth]{fig3_left_bloc_by_measure.png}
+\caption{Left-bloc proximity under four measures of attention. Each grey dot is one of the 210 possible sets of four groups; the exact $p$-value is the share of sets with $D$ at least as large as the left bloc's.}
+\label{fig:leftbloc}
+\end{figure*}
+
+\textbf{Why the measures diverge.} Two mechanisms have direct evidence. First, LDA isolates the pension reform, which the four left groups raised often (8.8--17.5\% of their questions on that topic, against 0.7--7.5\% for the others); CAP folds it into social welfare, and removing pension questions shrinks the CAP $D$ from 0.037 to 0.020. Second, LDA's environment topic (ecological transition and transport) is also prominent for RE (11.3\%) and DEM (12.3\%), diluting the distinctiveness of ECOLO (13.1\%) that keeps it apart from the other left groups under CAP. A third possibility, shared political vocabulary among the NUPES groups, cannot be separated from a shared agenda with word-based topics. Table~\ref{tab:robust} summarises how each conclusion depends on the measure.
+
+\begin{table*}
+\caption{Main results under the primary (CAP) and the exploratory (LDA) measure of attention.}
+\label{tab:robust}
+\small
+\begin{tabular}{L{0.2\textwidth}L{0.24\textwidth}L{0.3\textwidth}L{0.17\textwidth}}
+\toprule
+Hypothesis & CAP topics (primary) & LDA topics (exploratory) & Conclusion \\
+\midrule
+H1 small groups less diverse & $T = 0.023$ bits, $p = 0.31$ & normalised $T = 0.003$, $p = 0.42$ (dominant); $0.004$, $p = 0.28$ (probabilities) & Not supported \\
+H2a distributions differ & $V = 0.16$ (null 0.10), $p = 0.0001$ & $V = 0.17$ (null 0.08), $p < 0.001$ & Supported; modest \\
+H2b ECOLO -- environment & $+13.5$ pts, Holm $p = 0.001$ & no corresponding LDA topic & Supported \\
+H2b RN -- immigration & $+7.6$ pts, Holm $p = 0.001$ & $+5.8$ pts, Holm $p < 0.001$ & Supported \\
+H2b RN -- law \& crime / policing & $+4.3$ pts, Holm $p = 0.097$ & $+5.7$ pts, Holm $p = 0.002$ & Not supported (CAP); narrow issue \\
+H2b GDR, SOC -- welfare / pensions & $+7.7$, $+7.1$ pts; Holm $p = 0.017$, $0.030$ & $+11.1$, $+6.1$ pts; Holm $p < 0.001$, $0.008$ & Supported; pension-driven \\
+H2b LFI -- welfare / pensions & $+1.3$ pts, Holm $p = 1.0$ & $+4.0$ pts, Holm $p = 0.008$ & Not supported (CAP) \\
+H2c left bloc closer & $D = 0.037$, rank 26/210, $p = 0.12$ & $D = 0.062$: rank 5, $p = 0.024$ (dominant); rank 1, $p = 0.005$ (probabilities) & Not supported (CAP); depends on measure \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\raggedright\footnotesize
+CAP Holm correction over 11 pairs, LDA over the 6 pairs with a corresponding topic fixed in advance. Smallest attainable permutation $p = 1/10{,}001$; smallest exact $p$ for H2c $= 1/210$. Sources: \texttt{outputs/tables/rq1\_results.md}, \texttt{rq2\_h2ab\_results.md}, \texttt{rq2\_h2c\_results.md}, \texttt{lda\_robustness.md}, \texttt{report\_h2c\_measures.csv}.
+\end{table*}
+
+% =====================================================================
+\section{Limitations}
+
+\begin{itemize}
+\item \textbf{Few units for RQ1.} With ten groups, the smallest attainable $p$ of the split test is $1/252 \approx 0.004$ and power is low; a moderate size effect cannot be ruled out. Size is also confounded with other traits (three of the five small groups are left-wing, and small groups ask more questions per seat).
+\item \textbf{Dependent observations.} Members ask up to 15 questions each; the within-week permutation accounts for the shared weekly news agenda but not for clustering by member, so $p$-values may be too small.
+\item \textbf{Measurement error.} The CAP coding depends on official rubriques (12 missing, some misindexed), and the validation was AI-assisted with researcher review rather than independent human coding, so agreement may be overstated. Law and crime is the least reliable of the frequent topics (10 of 16 agree).
+\item \textbf{Baseline and multiplicity.} The pooled baseline gives most weight to large groups (RE asks 18\% of all questions). The sensitivity analyses are not corrected across specifications.
+\item \textbf{LDA.} Word-based topics mix agenda and wording, labels involve interpretation, and the 25 fits are not independent evidence.
+\item \textbf{Scope and design.} One legislature, cut short by the June 2024 dissolution and dominated by the pension reform; the analysis is descriptive and supports no causal claim about why groups emphasise what they do.
+\end{itemize}
+
+% =====================================================================
+\section{Policy takeaway}
+
+\paragraph{What the evidence shows.} QAG work as a shared national agenda: all ten groups question the government across most policy areas, whatever their size. Partisan differentiation is real but concentrated in a few issues, mainly immigration for the RN, the environment for the Ecologists, and the 2023 pension reform for the left. For citizens and journalists, a group's QAG are a fair summary of its priorities only on these few issues; on most others, groups ask about the same things.
+
+\paragraph{Implications for monitoring tools.} Parliamentary monitoring sites and public dashboards that classify activity by official subject headings should (1) \emph{publish their topic scheme and its granularity}, because a broad category can hide an event such as the pension reform, and a fine-grained one can make it dominate; (2) \emph{report effect sizes against a stated baseline}, such as percentage points above the chamber-wide share, rather than significance alone, since even modest differences are significant with 1,926 questions; and (3) \emph{validate automated topics} against a human-checked classification before using them to compare parties, as we did for LDA.
+
+\paragraph{What the evidence does not show.} The data describe emphasis, not ownership or effectiveness: a group asking more about an issue does not show that voters credit it on that issue, nor that its questions changed policy. Claims that a party ``owns'' an issue on the basis of its parliamentary attention should say whether they mean a narrow issue or a broad domain, and which measure of attention they use.
+
+% =====================================================================
+\section*{Data and code availability}
+Open data: Assemblée nationale (Licence Ouverte), CHES 2019, and two published survey reports; URLs and SHA-256 checksums in the repository. Code, outputs and the supplement with all moved tables (\texttt{docs/report\_supplement.md}): \authornotetext{repository URL}.
+
+\section*{Declaration of AI use}
+\authornotetext{Draft for the author's review: check every statement against your own records and the course policy, and resolve the bracketed items.}
+
+This project used Claude (Anthropic), through the Claude Code extension for Visual Studio Code (model in the final sessions: Claude Opus 5.5 \authornotetext{confirm the model or models used in earlier sessions}), as a research and programming assistant under the author's direction.
+
+\paragraph{Researcher decisions and reviews.} The author defined the research questions and hypotheses \authornotetext{state whether the 11 owner--topic pairs came from your note of intent or were proposed by the AI and approved by you}; took or approved every methodological decision in the project's decisions log before the corresponding results were computed (data sources and exclusions, classification rules, sensitivity analyses, tests, LDA preprocessing and selection rule, CAP--LDA correspondence); reviewed the 34 uncertain validation codes and decided to accept the 66 high-confidence ones; approved the ownership evidence grades before testing; reviewed each stage's results and decided their interpretation \authornotetext{state who drafted the LDA topic labels: the decisions log says the researcher; correct this if the AI proposed them}; and revised the report \authornotetext{describe your revisions}.
+
+\paragraph{AI-assisted work.} \emph{Coding:} the AI proposed the rubrique-to-topic mapping, the rules and the alternative codings, and proposed the validation codes (AI-assisted coding with researcher review, not independent human coding). \emph{Implementation:} it wrote the Python pipeline, notebook and repository tools. \emph{Analysis:} it ran the scripts and summarised their outputs; all numbers are computed by these scripts from public data, the AI generated no data, and no specification or model was chosen according to whether it supported a hypothesis. \emph{Drafting and checking:} it drafted the outline and the report versions, checked bibliographic details against Crossref, OpenAlex, publisher sites and catalogues, checked the institutional rules against the Assembly's texts, and assessed the data licences. The author remains responsible for the content.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\end{document}

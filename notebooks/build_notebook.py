@@ -307,7 +307,7 @@ md(r"""
 
 A random sample of **100 questions** (seed 20240609; `07_validation_sample.py`) was coded blind: the coder saw only the title and the text (party names masked), never the rubrique, the proposed topic or the group.
 
-**The coding was AI-assisted with researcher review, not independent human coding.** An AI model proposed a code and a confidence level for each question; the researcher reviewed all 34 medium- or low-confidence cases and changed one. The 66 high-confidence codes were accepted without individual review. The final codes are in `classification/validation/validation_sample_coded.csv` (a manual input). `08_score_validation.py` compares them with the proposed classification. The coding scheme was **not** changed in response.
+**The coding was done manually by the researcher** (a single coder): a code, an optional secondary code and a confidence level for each question. The researcher then re-reviewed the 34 medium- or low-confidence cases and changed one. An AI-generated coding was explored but not used (decisions log C11). The final codes are in `classification/validation/validation_sample_coded.csv` (a manual input). `08_score_validation.py` compares them with the proposed classification. The coding scheme was **not** changed in response.
 """)
 code(r"""
 run("07_validation_sample.py")
@@ -636,7 +636,7 @@ md(r"""
 ### Limitations
 - **Power:** only 10 groups, so RQ1 is exploratory and the exact tests have low power.
 - **Clustering:** repeated questions by the same MP (up to 15) are not modelled; the within-week permutation handles only the shared weekly agenda.
-- **Classification:** law & crime is the least reliable topic (62% agreement in validation), and the validation is AI-assisted with researcher review rather than independent human coding.
+- **Classification:** law & crime is the least reliable topic (62% agreement in validation), and the validation has a single coder, so it is not inter-coder reliability.
 - **Baseline:** the pooled baseline for H2b gives RE, which asks 18% of all questions, the most weight.
 - **Inference:** the sensitivity analyses are descriptive and not corrected across specifications. The LDA analyses are exploratory, and word-based topics mix agenda and wording.
 - **Scope:** one legislature, cut short by the 2024 dissolution and dominated by the 2023 pension reform.

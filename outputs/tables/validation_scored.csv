@@ -1,101 +1,101 @@
 ﻿val_id,title,coder_topic,coder_secondary,coder_confidence,coder_note,review_status,qag_uid,numero,rubrique,topic_detailed,topic,topic_source,group,proposed_secondary,strict,lenient,topic_s6_alt,strict_s6
-V001,RETRAITÉS DE LA FONCTION PUBLIQUE OUTRE-MER,13,,high,,"AI code, not reviewed individually",QANR5L16QG1029,1029,outre-mer,13,13,question_level,GDR,,True,True,13,True
-V002,AUGMENTATION DES FRANCHISES MÉDICALES,3,13,high,,"AI code, not reviewed individually",QANR5L16QG1541,1541,sécurité des biens et des personnes,12,12,rubrique,RN,,False,False,12,False
-V003,PROJET DE FORAGE PÉTROLIER EN GIRONDE,7,8,high,,"AI code, not reviewed individually",QANR5L16QG1566,1566,environnement,7,7,rubrique,LFI,,True,True,7,True
-V004,TEMPÊTES CIARAN ET DOMINGOS,15,8,medium,,"AI code, reviewed by researcher",QANR5L16QG1319,1319,catastrophes naturelles,15,15,rubrique,HOR,,True,True,15,True
-V005,RATIFICATION DU CETA,19,4,medium,,"AI code, reviewed by researcher",QANR5L16QG1706,1706,agriculture,4,4,rubrique,LFI,,False,True,4,False
-V006,SITUATION DES FEMMES ET RÉFORME DES RETRAITES,13,2,medium,,"AI code, reviewed by researcher",QANR5L16QG621,621,femmes,12,12,rubrique,LFI,,False,False,2,False
-V007,RÉFORME DE L'ASSURANCE CHÔMAGE,5,13,high,,"AI code, not reviewed individually",QANR5L16QG1761,1761,chômage,5,5,rubrique,LFI,,True,True,5,True
-V008,LUTTE CONTRE LE SANS-ABRISME,14,13,high,,"AI code, not reviewed individually",QANR5L16QG1191,1191,logement,14,14,rubrique,ECOLO,,True,True,14,True
-V009,TREMBLEMENT DE TERRE DANS L'OUEST,15,14,medium,,"AI code, reviewed by researcher",QANR5L16QG983,983,catastrophes naturelles,15,15,rubrique,DEM,,True,True,15,True
-V010,SITUATION EN ISRAËL,19,12,medium,,"AI code, reviewed by researcher",QANR5L16QG1188,1188,politique extérieure,19,19,rubrique,LR,,True,True,19,True
-V011,RÉFORME DE L'ASSURANCE CHÔMAGE,5,13,high,,"AI code, not reviewed individually",QANR5L16QG1890,1890,chômage,5,5,rubrique,LIOT,,True,True,5,True
-V012,MORT DE THOMAS À CRÉPOL,12,2,medium,,"AI code, reviewed by researcher",QANR5L16QG1382,1382,discriminations,2,2,rubrique,ECOLO,,False,True,2,False
-V013,DÉFICIT DE GYNÉCOLOGUES MÉDICAUX,3,,high,,"AI code, not reviewed individually",QANR5L16QG1048,1048,médecine,3,3,rubrique,SOC,,True,True,3,True
-V014,RÉFORME DES RETRAITES,13,,high,,"AI code, not reviewed individually",QANR5L16QG571,571,retraites : généralités,13,13,rubrique,LR,,True,True,13,True
-V015,MANQUE DE PLACES D'HÉBERGEMENT D'URGENCE,14,13,high,,"AI code, not reviewed individually",QANR5L16QG222,222,logement,14,14,rubrique,GDR,,True,True,14,True
-V016,RÉFORME DES RETRAITES,13,5,high,,"AI code, not reviewed individually",QANR5L16QG522,522,retraites : généralités,13,13,rubrique,LFI,,True,True,13,True
-V017,CRISE DU LOGEMENT,14,,high,,"AI code, not reviewed individually",QANR5L16QG931,931,logement,14,14,rubrique,RN,,True,True,14,True
-V018,PLAN DÉCENNAL NATIONAL DE LA PRISE EN CHARGE DE LA DOULEUR ET DES SOINS PALLIATIFS,3,,high,,"AI code, not reviewed individually",QANR5L16QG747,747,fin de vie et soins palliatifs,3,3,rubrique,RE,,True,True,3,True
-V019,SITUATION DE L'ENTREPRISE BIOGARAN,1A,5,medium,,"AI code, reviewed by researcher",QANR5L16QG1801,1801,entreprises,15,15,rubrique,RN,,False,False,15,False
-V020,COMMÉMORATIONS DU QUATRE-VINGTIÈME ANNIVERSAIRE DU DÉBARQUEMENT,19,12,medium,,"AI code, reviewed by researcher",QANR5L16QG1893,1893,anciens combattants et victimes de guerre,16,19,rubrique,HOR,,True,True,19,True
-V021,VIOLENCES CONTRE LES FORCES DE L'ORDRE,12,,high,,"AI code, not reviewed individually",QANR5L16QG1836,1836,ordre public,12,12,rubrique,LR,,True,True,12,True
-V022,RÉFORME DES RETRAITES,13,20,medium,,"AI code, reviewed by researcher",QANR5L16QG474,474,retraites : généralités,13,13,rubrique,LFI,,True,True,13,True
-V023,BILAN DES « CENT JOURS »,20,,high,,"AI code, not reviewed individually",QANR5L16QG1064,1064,Gouvernement,20,20,rubrique,SOC,,True,True,20,True
-V024,POLITIQUE ÉNERGÉTIQUE,8,,high,,"AI code, not reviewed individually",QANR5L16QG42,42,énergie et carburants,8,8,rubrique,RE,,True,True,8,True
-V025,SCOLARISATION DES ENFANTS AUTISTES,6,13,medium,,"AI code, reviewed by researcher",QANR5L16QG719,719,personnes handicapées,13,13,rubrique,RN,,False,True,13,False
-V026,PROJET DE LOI SUR L'IMMIGRATION,9,2,high,,"AI code, not reviewed individually",QANR5L16QG1463,1463,immigration,9,9,rubrique,SOC,,True,True,9,True
-V027,ASSISES DE LA PÉDIATRIE,3,,high,,"AI code, not reviewed individually",QANR5L16QG1901,1901,santé,3,3,rubrique,RE,,True,True,3,True
-V028,HOMMAGE À GISÈLE HALIMI,20,2,medium,"Retained 20: the request is admission to the Panthéon, not a change in women's-rights policy.","AI code, reviewed by researcher; decision recorded",QANR5L16QG622,622,femmes,12,12,rubrique,SOC,,False,False,2,False
-V029,CONVOCATION DE MATHILDE PANOT DEVANT LA JUSTICE,2,12,medium,,"AI code, reviewed by researcher",QANR5L16QG1793,1793,droits fondamentaux,2,2,rubrique,LFI,,True,True,2,True
-V030,INÉGALITÉS SCOLAIRES EN SEINE-SAINT-DENIS,6,,high,,"AI code, not reviewed individually",QANR5L16QG1649,1649,retraites : régime général,13,13,rubrique,GDR,,False,False,13,False
-V031,EFFONDREMENT D'UN IMMEUBLE À MARSEILLE,15,14,medium,,"AI code, reviewed by researcher",QANR5L16QG754,754,aide aux victimes,12,12,rubrique,LFI,,False,False,13,False
-V032,SOINS PALLIATIFS,3,,high,,"AI code, not reviewed individually",QANR5L16QG1681,1681,fin de vie et soins palliatifs,3,3,rubrique,LR,,True,True,3,True
-V033,RASSEMBLEMENT POUR ADAMA TRAORÉ,12,2,medium,,"AI code, reviewed by researcher",QANR5L16QG1070,1070,ordre public,12,12,rubrique,LFI,,True,True,12,True
-V034,VIOLENCES EN GUADELOUPE,12,,high,,"AI code, not reviewed individually",QANR5L16QG1704,1704,sécurité des biens et des personnes,12,12,rubrique,SOC,,True,True,12,True
-V035,STATUT DES SAPEURS-POMPIERS VOLONTAIRES,5,20,medium,,"AI code, reviewed by researcher",QANR5L16QG1629,1629,sécurité des biens et des personnes,12,12,rubrique,LR,,False,False,12,False
-V036,PRIX DES CARBURANTS AUX ANTILLES,8,10,high,,"AI code, not reviewed individually",QANR5L16QG547,547,outre-mer,8,8,question_level,LIOT,,True,True,8,True
-V037,PROJET FERROVIAIRE LYON-TURIN,10,12,high,,"AI code, not reviewed individually",QANR5L16QG989,989,transports ferroviaires,10,10,rubrique,LR,,True,True,10,True
-V038,PLAN ÉCOPHYTO,7,3,medium,,"AI code, reviewed by researcher",QANR5L16QG1852,1852,produits dangereux,7,7,rubrique,ECOLO,,True,True,7,True
-V039,MOBILISATION DES AGRICULTEURS,4,13,high,,"AI code, not reviewed individually",QANR5L16QG1512,1512,agriculture,4,4,rubrique,HOR,,True,True,4,True
-V040,POLITIQUE DE SÉCURITÉ,12,9,high,,"AI code, not reviewed individually",QANR5L16QG1146,1146,sécurité des biens et des personnes,12,12,rubrique,RN,,True,True,12,True
-V041,SITUATION EN ISRAËL,19,,high,,"AI code, not reviewed individually",QANR5L16QG1180,1180,politique extérieure,19,19,rubrique,ECOLO,,True,True,19,True
-V042,JOURNÉE MONDIALE DE LA SANTÉ MENTALE,3,,high,,"AI code, not reviewed individually",QANR5L16QG1189,1189,santé,3,3,rubrique,RE,,True,True,3,True
-V043,GRIPPE AVIAIRE,4,,high,,"AI code, not reviewed individually",QANR5L16QG599,599,élevage,4,4,rubrique,LIOT,,True,True,4,True
-V044,FAILLITE DE LA SILICON VALLEY BANK,15,,high,,"AI code, not reviewed individually",QANR5L16QG665,665,banques et établissements financiers,15,15,rubrique,LR,,True,True,15,True
-V045,EXPOSITION DES SAPEURS-POMPIERS AUX SUBSTANCES TOXIQUES,5,3,medium,,"AI code, reviewed by researcher",QANR5L16QG1258,1258,accidents du travail et maladies professionnelles,5,5,rubrique,GDR,,True,True,5,True
-V046,LIBÉRATION DE DEUX RESSORTISSANTS FRANÇAIS EN IRAN,19,,high,,"AI code, not reviewed individually",QANR5L16QG863,863,politique extérieure,19,19,rubrique,RE,,True,True,19,True
-V047,PRÉVENTION EN MATIÈRE DE SANTÉ,3,,high,,"AI code, not reviewed individually",QANR5L16QG1101,1101,santé,3,3,rubrique,RE,,True,True,3,True
-V048,FERMETURE DE L'USINE LU-BELIN À CHÂTEAU-THIERRY,1A,5,medium,,"AI code, reviewed by researcher",QANR5L16QG1568,1568,industrie,1A,1A,rubrique,RN,,True,True,1A,True
-V049,PROPOSITION DE LOI ABROGEANT LE RECUL DE L'ÂGE DE DÉPART À LA RETRAITE,20,13,medium,Retained 20: the concern is parliamentary procedure and the blocking of a vote; pensions are the underlying issue.,"AI code, reviewed by researcher; decision recorded",QANR5L16QG904,904,Parlement,20,20,rubrique,GDR,,True,True,20,True
-V050,SITUATION DE L'ÉDUCATION NATIONALE,6,,high,,"AI code, not reviewed individually",QANR5L16QG602,602,enseignement,6,6,rubrique,SOC,,True,True,6,True
-V051,SITUATION À GAZA,19,,high,,"AI code, not reviewed individually",QANR5L16QG1569,1569,politique extérieure,19,19,rubrique,GDR,,True,True,19,True
-V052,VIE CHÈRE EN OUTRE-MER,1A,13,high,,"AI code, not reviewed individually",QANR5L16QG408,408,outre-mer,1A,1A,question_level,GDR,,True,True,1A,True
-V053,PROJET DE LOI SUR LA FIN DE VIE,3,2,high,,"AI code, not reviewed individually",QANR5L16QG1599,1599,fin de vie et soins palliatifs,3,3,rubrique,LFI,,True,True,3,True
-V054,TRANSPORTS PENDANT LES JEUX OLYMPIQUES ET PARALYMPIQUES 2024,10,,high,,"AI code, not reviewed individually",QANR5L16QG1470,1470,transports,10,10,rubrique,RE,,True,True,10,True
-V055,IMMIGRATION,9,,high,,"AI code, not reviewed individually",QANR5L16QG1124,1124,immigration,9,9,rubrique,RN,,True,True,9,True
-V056,PROJET DE LOI SUR L'IMMIGRATION,9,2,high,,"AI code, not reviewed individually",QANR5L16QG1460,1460,immigration,9,9,rubrique,GDR,,True,True,9,True
-V057,HOMICIDE ROUTIER,10,12,medium,Retained 10: the policy objective is road safety.,"AI code, reviewed by researcher; decision recorded",QANR5L16QG1097,1097,sécurité routière,10,10,rubrique,RE,,True,True,10,True
-V058,CHÈQUE ÉNERGIE,8,13,medium,,"AI code, reviewed by researcher",QANR5L16QG1768,1768,énergie et carburants,8,8,rubrique,SOC,,True,True,8,True
-V059,PROJET DE LOI D'ORIENTATION AGRICOLE,4,,high,,"AI code, not reviewed individually",QANR5L16QG1904,1904,agriculture,4,4,rubrique,SOC,,True,True,4,True
-V060,INTERDICTION DES VOITURES THERMIQUES,7,1A,medium,,"AI code, reviewed by researcher",QANR5L16QG1825,1825,énergie et carburants,8,8,rubrique,RN,,False,False,8,False
-V061,NOUVELLES TECHNIQUES GÉNOMIQUES,4,7,medium,,"AI code, reviewed by researcher",QANR5L16QG1670,1670,agriculture,4,4,rubrique,ECOLO,,True,True,4,True
-V062,RÉFORME DES RETRAITES,13,,high,,"AI code, not reviewed individually",QANR5L16QG395,395,retraites : généralités,13,13,rubrique,RE,,True,True,13,True
-V063,ATTAQUE TERRORISTE À ARRAS,6,12,medium,Retained 6: the question asks about support and resources for teaching staff.,"AI code, reviewed by researcher; decision recorded",QANR5L16QG1214,1214,terrorisme,12,12,rubrique,RE,,False,True,19,False
-V064,COMPÉTENCES DANS LE SECTEUR AUTOMOBILE,5,1A,medium,,"AI code, reviewed by researcher",QANR5L16QG1480,1480,automobiles,10,10,rubrique,RE,,False,False,10,False
-V065,SOUTIEN AUX VITICULTEURS,4,,high,,"AI code, not reviewed individually",QANR5L16QG174,174,agriculture,4,4,rubrique,RE,,True,True,4,True
-V066,RECRUTEMENT DES MÉDECINS,3,,high,,"AI code, not reviewed individually",QANR5L16QG1525,1525,professions de santé,3,3,rubrique,LR,,True,True,3,True
-V067,TRENTE ANS DU GÉNOCIDE AU RWANDA,19,20,low,Extraction was incomplete (61 of ~284 words; unclosed <i> tag in the source). Full text asks about bilateral relations with Rwanda: retained 19.,"AI code, reviewed by researcher; decision recorded",QANR5L16QG1778,1778,politique extérieure,19,19,rubrique,RE,,True,True,19,True
-V068,SITUATION À GAZA ET À RAFAH,19,,high,,"AI code, not reviewed individually",QANR5L16QG1590,1590,politique extérieure,19,19,rubrique,LFI,,True,True,19,True
-V069,LUTTE CONTRE LE NARCOTRAFIC,12,,high,,"AI code, not reviewed individually",QANR5L16QG1841,1841,drogue,12,12,rubrique,HOR,,True,True,12,True
-V070,POLITIQUE DE LA FRANCE EN AFRIQUE,19,,high,,"AI code, not reviewed individually",QANR5L16QG613,613,politique extérieure,19,19,rubrique,ECOLO,,True,True,19,True
-V071,CONCERTATIONS EN MATIÈRE DE REVALORISATION ET D'ATTRACTIVITÉ DU MÉTIER D'ENSEIGNANT,6,5,high,,"AI code, not reviewed individually",QANR5L16QG488,488,enseignement,6,6,rubrique,RE,,True,True,6,True
-V072,LUTTE CONTRE LA DÉLINQUANCE DES MINEURS,12,,high,,"AI code, not reviewed individually",QANR5L16QG1899,1899,justice,12,12,rubrique,RE,,True,True,12,True
-V073,ATTAQUE À ANNECY,12,9,medium,,"AI code, reviewed by researcher",QANR5L16QG952,952,sécurité des biens et des personnes,12,12,rubrique,RE,,True,True,12,True
-V074,SITUATION À MAYOTTE,12,,high,,"AI code, not reviewed individually",QANR5L16QG1581,1581,outre-mer,12,12,question_level,LIOT,9,True,True,12,True
-V075,RÉFORME DES RETRAITES,13,,high,,"AI code, not reviewed individually",QANR5L16QG614,614,retraites : généralités,13,13,rubrique,LFI,,True,True,13,True
-V076,CANICULE ET SÉCHERESSE,7,4,high,,"AI code, not reviewed individually",QANR5L16QG88,88,climat,7,7,rubrique,ECOLO,,True,True,7,True
-V077,INSCRIPTION SUR LES LISTES ÉLECTORALES,20,,high,,"AI code, not reviewed individually",QANR5L16QG1733,1733,élections et référendums,20,20,rubrique,LFI,,True,True,20,True
-V078,PROJET DE LOI D'ORIENTATION AGRICOLE,4,,high,,"AI code, not reviewed individually",QANR5L16QG1728,1728,agriculture,4,4,rubrique,HOR,,True,True,4,True
-V079,COÛT DE L'ÉNERGIE,8,,high,,"AI code, not reviewed individually",QANR5L16QG1111,1111,énergie et carburants,8,8,rubrique,ECOLO,,True,True,8,True
-V080,RAPPORT DE LA MIVILUDES,12,3,medium,,"AI code, reviewed by researcher",QANR5L16QG250,250,sectes et sociétés secrètes,12,12,rubrique,DEM,,True,True,2,False
-V081,POLITIQUE INDUSTRIELLE,1A,,high,,"AI code, not reviewed individually",QANR5L16QG1835,1835,industrie,1A,1A,rubrique,RN,,True,True,1A,True
-V082,SÉCURITÉ CARCÉRALE,12,,high,,"AI code, not reviewed individually",QANR5L16QG1920,1920,lieux de privation de liberté,12,12,rubrique,LR,,True,True,12,True
-V083,CRISE DE L'EAU POTABLE EN GUADELOUPE ET À MAYOTTE,7,1A,medium,,"AI code, reviewed by researcher",QANR5L16QG211,211,outre-mer,7,7,question_level,LIOT,21,True,True,7,True
-V084,REMBOURSEMENT DES PRÊTS GARANTIS PAR L'ÉTAT,15,5,high,,"AI code, not reviewed individually",QANR5L16QG1288,1288,entreprises,15,15,rubrique,LR,,True,True,15,True
-V085,SUITE DU PROJET DE LOI SUR L'IMMIGRATION,9,12,high,,"AI code, not reviewed individually",QANR5L16QG1429,1429,immigration,9,9,rubrique,RN,,True,True,9,True
-V086,POLLUTION AUX PFAS,7,,high,,"AI code, not reviewed individually",QANR5L16QG97,97,pollution,7,7,rubrique,DEM,,True,True,7,True
-V087,SANTÉ SCOLAIRE,3,6,medium,Changed 6 -> 3 (secondary 6): the main concern is the shortage of health professionals in schools.,"AI code, reviewed by researcher; decision recorded",QANR5L16QG295,295,santé,3,3,rubrique,LIOT,,True,True,3,True
-V088,SITUATION DANS LA BANDE DE GAZA,19,,high,,"AI code, not reviewed individually",QANR5L16QG1905,1905,politique extérieure,19,19,rubrique,RE,,True,True,19,True
-V089,MANIFESTATIONS AGRICOLES,4,1B,high,,"AI code, not reviewed individually",QANR5L16QG1370,1370,agriculture,4,4,rubrique,RN,,True,True,4,True
-V090,SITUATION DES EHPAD,3,13,medium,,"AI code, reviewed by researcher",QANR5L16QG1909,1909,établissements de santé,3,3,rubrique,LIOT,,True,True,3,True
-V091,CRISE DU LOGEMENT,14,,high,,"AI code, not reviewed individually",QANR5L16QG1159,1159,logement,14,14,rubrique,HOR,,True,True,14,True
-V092,REMBOURSEMENT DES CURES THERMALES,3,,high,,"AI code, not reviewed individually",QANR5L16QG191,191,assurance maladie maternité,3,3,rubrique,LR,,True,True,3,True
-V093,MOBILISATION DES AGRICULTEURS,19,4,medium,,"AI code, reviewed by researcher",QANR5L16QG1545,1545,commerce extérieur,18,19,rubrique,LFI,,True,True,4,False
-V094,BAS SALAIRES ET POUVOIR D'ACHAT,5,1A,high,,"AI code, not reviewed individually",QANR5L16QG1434,1434,pouvoir d'achat,1A,1A,rubrique,LIOT,,False,True,1A,False
-V095,CRISE DU LOGEMENT ÉTUDIANT,14,6,medium,,"AI code, reviewed by researcher",QANR5L16QG1230,1230,logement,14,14,rubrique,SOC,,True,True,14,True
-V096,FRANÇAIS DÉTENUS EN IRAN,19,,high,,"AI code, not reviewed individually",QANR5L16QG1754,1754,politique extérieure,19,19,rubrique,RE,,True,True,19,True
-V097,SITUATION DES THERMES DE PLOMBIÈRES,15,3,medium,,"AI code, reviewed by researcher",QANR5L16QG218,218,entreprises,15,15,rubrique,LIOT,,True,True,15,True
-V098,RÉFORME DU MARCHÉ DE L'ÉLECTRICITÉ,8,,high,,"AI code, not reviewed individually",QANR5L16QG1263,1263,énergie et carburants,8,8,rubrique,LR,,True,True,8,True
-V099,RÉFORME DES RETRAITES,13,,high,,"AI code, not reviewed individually",QANR5L16QG566,566,retraites : généralités,13,13,rubrique,GDR,,True,True,13,True
-V100,MODALITÉS DE RÉSILIATION DES CONTRATS ÉNERGÉTIQUES,8,15,high,,"AI code, not reviewed individually",QANR5L16QG439,439,énergie et carburants,8,8,rubrique,HOR,,True,True,8,True
+V001,RETRAITÉS DE LA FONCTION PUBLIQUE OUTRE-MER,13,,high,,high confidence; not re-reviewed,QANR5L16QG1029,1029,outre-mer,13,13,question_level,GDR,,True,True,13,True
+V002,AUGMENTATION DES FRANCHISES MÉDICALES,3,13,high,,high confidence; not re-reviewed,QANR5L16QG1541,1541,sécurité des biens et des personnes,12,12,rubrique,RN,,False,False,12,False
+V003,PROJET DE FORAGE PÉTROLIER EN GIRONDE,7,8,high,,high confidence; not re-reviewed,QANR5L16QG1566,1566,environnement,7,7,rubrique,LFI,,True,True,7,True
+V004,TEMPÊTES CIARAN ET DOMINGOS,15,8,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1319,1319,catastrophes naturelles,15,15,rubrique,HOR,,True,True,15,True
+V005,RATIFICATION DU CETA,19,4,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1706,1706,agriculture,4,4,rubrique,LFI,,False,True,4,False
+V006,SITUATION DES FEMMES ET RÉFORME DES RETRAITES,13,2,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG621,621,femmes,12,12,rubrique,LFI,,False,False,2,False
+V007,RÉFORME DE L'ASSURANCE CHÔMAGE,5,13,high,,high confidence; not re-reviewed,QANR5L16QG1761,1761,chômage,5,5,rubrique,LFI,,True,True,5,True
+V008,LUTTE CONTRE LE SANS-ABRISME,14,13,high,,high confidence; not re-reviewed,QANR5L16QG1191,1191,logement,14,14,rubrique,ECOLO,,True,True,14,True
+V009,TREMBLEMENT DE TERRE DANS L'OUEST,15,14,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG983,983,catastrophes naturelles,15,15,rubrique,DEM,,True,True,15,True
+V010,SITUATION EN ISRAËL,19,12,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1188,1188,politique extérieure,19,19,rubrique,LR,,True,True,19,True
+V011,RÉFORME DE L'ASSURANCE CHÔMAGE,5,13,high,,high confidence; not re-reviewed,QANR5L16QG1890,1890,chômage,5,5,rubrique,LIOT,,True,True,5,True
+V012,MORT DE THOMAS À CRÉPOL,12,2,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1382,1382,discriminations,2,2,rubrique,ECOLO,,False,True,2,False
+V013,DÉFICIT DE GYNÉCOLOGUES MÉDICAUX,3,,high,,high confidence; not re-reviewed,QANR5L16QG1048,1048,médecine,3,3,rubrique,SOC,,True,True,3,True
+V014,RÉFORME DES RETRAITES,13,,high,,high confidence; not re-reviewed,QANR5L16QG571,571,retraites : généralités,13,13,rubrique,LR,,True,True,13,True
+V015,MANQUE DE PLACES D'HÉBERGEMENT D'URGENCE,14,13,high,,high confidence; not re-reviewed,QANR5L16QG222,222,logement,14,14,rubrique,GDR,,True,True,14,True
+V016,RÉFORME DES RETRAITES,13,5,high,,high confidence; not re-reviewed,QANR5L16QG522,522,retraites : généralités,13,13,rubrique,LFI,,True,True,13,True
+V017,CRISE DU LOGEMENT,14,,high,,high confidence; not re-reviewed,QANR5L16QG931,931,logement,14,14,rubrique,RN,,True,True,14,True
+V018,PLAN DÉCENNAL NATIONAL DE LA PRISE EN CHARGE DE LA DOULEUR ET DES SOINS PALLIATIFS,3,,high,,high confidence; not re-reviewed,QANR5L16QG747,747,fin de vie et soins palliatifs,3,3,rubrique,RE,,True,True,3,True
+V019,SITUATION DE L'ENTREPRISE BIOGARAN,1A,5,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1801,1801,entreprises,15,15,rubrique,RN,,False,False,15,False
+V020,COMMÉMORATIONS DU QUATRE-VINGTIÈME ANNIVERSAIRE DU DÉBARQUEMENT,19,12,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1893,1893,anciens combattants et victimes de guerre,16,19,rubrique,HOR,,True,True,19,True
+V021,VIOLENCES CONTRE LES FORCES DE L'ORDRE,12,,high,,high confidence; not re-reviewed,QANR5L16QG1836,1836,ordre public,12,12,rubrique,LR,,True,True,12,True
+V022,RÉFORME DES RETRAITES,13,20,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG474,474,retraites : généralités,13,13,rubrique,LFI,,True,True,13,True
+V023,BILAN DES « CENT JOURS »,20,,high,,high confidence; not re-reviewed,QANR5L16QG1064,1064,Gouvernement,20,20,rubrique,SOC,,True,True,20,True
+V024,POLITIQUE ÉNERGÉTIQUE,8,,high,,high confidence; not re-reviewed,QANR5L16QG42,42,énergie et carburants,8,8,rubrique,RE,,True,True,8,True
+V025,SCOLARISATION DES ENFANTS AUTISTES,6,13,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG719,719,personnes handicapées,13,13,rubrique,RN,,False,True,13,False
+V026,PROJET DE LOI SUR L'IMMIGRATION,9,2,high,,high confidence; not re-reviewed,QANR5L16QG1463,1463,immigration,9,9,rubrique,SOC,,True,True,9,True
+V027,ASSISES DE LA PÉDIATRIE,3,,high,,high confidence; not re-reviewed,QANR5L16QG1901,1901,santé,3,3,rubrique,RE,,True,True,3,True
+V028,HOMMAGE À GISÈLE HALIMI,20,2,medium,"Retained 20: the request is admission to the Panthéon, not a change in women's-rights policy.","medium/low confidence; re-reviewed by researcher, decision recorded",QANR5L16QG622,622,femmes,12,12,rubrique,SOC,,False,False,2,False
+V029,CONVOCATION DE MATHILDE PANOT DEVANT LA JUSTICE,2,12,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1793,1793,droits fondamentaux,2,2,rubrique,LFI,,True,True,2,True
+V030,INÉGALITÉS SCOLAIRES EN SEINE-SAINT-DENIS,6,,high,,high confidence; not re-reviewed,QANR5L16QG1649,1649,retraites : régime général,13,13,rubrique,GDR,,False,False,13,False
+V031,EFFONDREMENT D'UN IMMEUBLE À MARSEILLE,15,14,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG754,754,aide aux victimes,12,12,rubrique,LFI,,False,False,13,False
+V032,SOINS PALLIATIFS,3,,high,,high confidence; not re-reviewed,QANR5L16QG1681,1681,fin de vie et soins palliatifs,3,3,rubrique,LR,,True,True,3,True
+V033,RASSEMBLEMENT POUR ADAMA TRAORÉ,12,2,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1070,1070,ordre public,12,12,rubrique,LFI,,True,True,12,True
+V034,VIOLENCES EN GUADELOUPE,12,,high,,high confidence; not re-reviewed,QANR5L16QG1704,1704,sécurité des biens et des personnes,12,12,rubrique,SOC,,True,True,12,True
+V035,STATUT DES SAPEURS-POMPIERS VOLONTAIRES,5,20,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1629,1629,sécurité des biens et des personnes,12,12,rubrique,LR,,False,False,12,False
+V036,PRIX DES CARBURANTS AUX ANTILLES,8,10,high,,high confidence; not re-reviewed,QANR5L16QG547,547,outre-mer,8,8,question_level,LIOT,,True,True,8,True
+V037,PROJET FERROVIAIRE LYON-TURIN,10,12,high,,high confidence; not re-reviewed,QANR5L16QG989,989,transports ferroviaires,10,10,rubrique,LR,,True,True,10,True
+V038,PLAN ÉCOPHYTO,7,3,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1852,1852,produits dangereux,7,7,rubrique,ECOLO,,True,True,7,True
+V039,MOBILISATION DES AGRICULTEURS,4,13,high,,high confidence; not re-reviewed,QANR5L16QG1512,1512,agriculture,4,4,rubrique,HOR,,True,True,4,True
+V040,POLITIQUE DE SÉCURITÉ,12,9,high,,high confidence; not re-reviewed,QANR5L16QG1146,1146,sécurité des biens et des personnes,12,12,rubrique,RN,,True,True,12,True
+V041,SITUATION EN ISRAËL,19,,high,,high confidence; not re-reviewed,QANR5L16QG1180,1180,politique extérieure,19,19,rubrique,ECOLO,,True,True,19,True
+V042,JOURNÉE MONDIALE DE LA SANTÉ MENTALE,3,,high,,high confidence; not re-reviewed,QANR5L16QG1189,1189,santé,3,3,rubrique,RE,,True,True,3,True
+V043,GRIPPE AVIAIRE,4,,high,,high confidence; not re-reviewed,QANR5L16QG599,599,élevage,4,4,rubrique,LIOT,,True,True,4,True
+V044,FAILLITE DE LA SILICON VALLEY BANK,15,,high,,high confidence; not re-reviewed,QANR5L16QG665,665,banques et établissements financiers,15,15,rubrique,LR,,True,True,15,True
+V045,EXPOSITION DES SAPEURS-POMPIERS AUX SUBSTANCES TOXIQUES,5,3,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1258,1258,accidents du travail et maladies professionnelles,5,5,rubrique,GDR,,True,True,5,True
+V046,LIBÉRATION DE DEUX RESSORTISSANTS FRANÇAIS EN IRAN,19,,high,,high confidence; not re-reviewed,QANR5L16QG863,863,politique extérieure,19,19,rubrique,RE,,True,True,19,True
+V047,PRÉVENTION EN MATIÈRE DE SANTÉ,3,,high,,high confidence; not re-reviewed,QANR5L16QG1101,1101,santé,3,3,rubrique,RE,,True,True,3,True
+V048,FERMETURE DE L'USINE LU-BELIN À CHÂTEAU-THIERRY,1A,5,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1568,1568,industrie,1A,1A,rubrique,RN,,True,True,1A,True
+V049,PROPOSITION DE LOI ABROGEANT LE RECUL DE L'ÂGE DE DÉPART À LA RETRAITE,20,13,medium,Retained 20: the concern is parliamentary procedure and the blocking of a vote; pensions are the underlying issue.,"medium/low confidence; re-reviewed by researcher, decision recorded",QANR5L16QG904,904,Parlement,20,20,rubrique,GDR,,True,True,20,True
+V050,SITUATION DE L'ÉDUCATION NATIONALE,6,,high,,high confidence; not re-reviewed,QANR5L16QG602,602,enseignement,6,6,rubrique,SOC,,True,True,6,True
+V051,SITUATION À GAZA,19,,high,,high confidence; not re-reviewed,QANR5L16QG1569,1569,politique extérieure,19,19,rubrique,GDR,,True,True,19,True
+V052,VIE CHÈRE EN OUTRE-MER,1A,13,high,,high confidence; not re-reviewed,QANR5L16QG408,408,outre-mer,1A,1A,question_level,GDR,,True,True,1A,True
+V053,PROJET DE LOI SUR LA FIN DE VIE,3,2,high,,high confidence; not re-reviewed,QANR5L16QG1599,1599,fin de vie et soins palliatifs,3,3,rubrique,LFI,,True,True,3,True
+V054,TRANSPORTS PENDANT LES JEUX OLYMPIQUES ET PARALYMPIQUES 2024,10,,high,,high confidence; not re-reviewed,QANR5L16QG1470,1470,transports,10,10,rubrique,RE,,True,True,10,True
+V055,IMMIGRATION,9,,high,,high confidence; not re-reviewed,QANR5L16QG1124,1124,immigration,9,9,rubrique,RN,,True,True,9,True
+V056,PROJET DE LOI SUR L'IMMIGRATION,9,2,high,,high confidence; not re-reviewed,QANR5L16QG1460,1460,immigration,9,9,rubrique,GDR,,True,True,9,True
+V057,HOMICIDE ROUTIER,10,12,medium,Retained 10: the policy objective is road safety.,"medium/low confidence; re-reviewed by researcher, decision recorded",QANR5L16QG1097,1097,sécurité routière,10,10,rubrique,RE,,True,True,10,True
+V058,CHÈQUE ÉNERGIE,8,13,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1768,1768,énergie et carburants,8,8,rubrique,SOC,,True,True,8,True
+V059,PROJET DE LOI D'ORIENTATION AGRICOLE,4,,high,,high confidence; not re-reviewed,QANR5L16QG1904,1904,agriculture,4,4,rubrique,SOC,,True,True,4,True
+V060,INTERDICTION DES VOITURES THERMIQUES,7,1A,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1825,1825,énergie et carburants,8,8,rubrique,RN,,False,False,8,False
+V061,NOUVELLES TECHNIQUES GÉNOMIQUES,4,7,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1670,1670,agriculture,4,4,rubrique,ECOLO,,True,True,4,True
+V062,RÉFORME DES RETRAITES,13,,high,,high confidence; not re-reviewed,QANR5L16QG395,395,retraites : généralités,13,13,rubrique,RE,,True,True,13,True
+V063,ATTAQUE TERRORISTE À ARRAS,6,12,medium,Retained 6: the question asks about support and resources for teaching staff.,"medium/low confidence; re-reviewed by researcher, decision recorded",QANR5L16QG1214,1214,terrorisme,12,12,rubrique,RE,,False,True,19,False
+V064,COMPÉTENCES DANS LE SECTEUR AUTOMOBILE,5,1A,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1480,1480,automobiles,10,10,rubrique,RE,,False,False,10,False
+V065,SOUTIEN AUX VITICULTEURS,4,,high,,high confidence; not re-reviewed,QANR5L16QG174,174,agriculture,4,4,rubrique,RE,,True,True,4,True
+V066,RECRUTEMENT DES MÉDECINS,3,,high,,high confidence; not re-reviewed,QANR5L16QG1525,1525,professions de santé,3,3,rubrique,LR,,True,True,3,True
+V067,TRENTE ANS DU GÉNOCIDE AU RWANDA,19,20,low,Extraction was incomplete (61 of ~284 words; unclosed <i> tag in the source). Full text asks about bilateral relations with Rwanda: retained 19.,"medium/low confidence; re-reviewed by researcher, decision recorded",QANR5L16QG1778,1778,politique extérieure,19,19,rubrique,RE,,True,True,19,True
+V068,SITUATION À GAZA ET À RAFAH,19,,high,,high confidence; not re-reviewed,QANR5L16QG1590,1590,politique extérieure,19,19,rubrique,LFI,,True,True,19,True
+V069,LUTTE CONTRE LE NARCOTRAFIC,12,,high,,high confidence; not re-reviewed,QANR5L16QG1841,1841,drogue,12,12,rubrique,HOR,,True,True,12,True
+V070,POLITIQUE DE LA FRANCE EN AFRIQUE,19,,high,,high confidence; not re-reviewed,QANR5L16QG613,613,politique extérieure,19,19,rubrique,ECOLO,,True,True,19,True
+V071,CONCERTATIONS EN MATIÈRE DE REVALORISATION ET D'ATTRACTIVITÉ DU MÉTIER D'ENSEIGNANT,6,5,high,,high confidence; not re-reviewed,QANR5L16QG488,488,enseignement,6,6,rubrique,RE,,True,True,6,True
+V072,LUTTE CONTRE LA DÉLINQUANCE DES MINEURS,12,,high,,high confidence; not re-reviewed,QANR5L16QG1899,1899,justice,12,12,rubrique,RE,,True,True,12,True
+V073,ATTAQUE À ANNECY,12,9,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG952,952,sécurité des biens et des personnes,12,12,rubrique,RE,,True,True,12,True
+V074,SITUATION À MAYOTTE,12,,high,,high confidence; not re-reviewed,QANR5L16QG1581,1581,outre-mer,12,12,question_level,LIOT,9,True,True,12,True
+V075,RÉFORME DES RETRAITES,13,,high,,high confidence; not re-reviewed,QANR5L16QG614,614,retraites : généralités,13,13,rubrique,LFI,,True,True,13,True
+V076,CANICULE ET SÉCHERESSE,7,4,high,,high confidence; not re-reviewed,QANR5L16QG88,88,climat,7,7,rubrique,ECOLO,,True,True,7,True
+V077,INSCRIPTION SUR LES LISTES ÉLECTORALES,20,,high,,high confidence; not re-reviewed,QANR5L16QG1733,1733,élections et référendums,20,20,rubrique,LFI,,True,True,20,True
+V078,PROJET DE LOI D'ORIENTATION AGRICOLE,4,,high,,high confidence; not re-reviewed,QANR5L16QG1728,1728,agriculture,4,4,rubrique,HOR,,True,True,4,True
+V079,COÛT DE L'ÉNERGIE,8,,high,,high confidence; not re-reviewed,QANR5L16QG1111,1111,énergie et carburants,8,8,rubrique,ECOLO,,True,True,8,True
+V080,RAPPORT DE LA MIVILUDES,12,3,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG250,250,sectes et sociétés secrètes,12,12,rubrique,DEM,,True,True,2,False
+V081,POLITIQUE INDUSTRIELLE,1A,,high,,high confidence; not re-reviewed,QANR5L16QG1835,1835,industrie,1A,1A,rubrique,RN,,True,True,1A,True
+V082,SÉCURITÉ CARCÉRALE,12,,high,,high confidence; not re-reviewed,QANR5L16QG1920,1920,lieux de privation de liberté,12,12,rubrique,LR,,True,True,12,True
+V083,CRISE DE L'EAU POTABLE EN GUADELOUPE ET À MAYOTTE,7,1A,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG211,211,outre-mer,7,7,question_level,LIOT,21,True,True,7,True
+V084,REMBOURSEMENT DES PRÊTS GARANTIS PAR L'ÉTAT,15,5,high,,high confidence; not re-reviewed,QANR5L16QG1288,1288,entreprises,15,15,rubrique,LR,,True,True,15,True
+V085,SUITE DU PROJET DE LOI SUR L'IMMIGRATION,9,12,high,,high confidence; not re-reviewed,QANR5L16QG1429,1429,immigration,9,9,rubrique,RN,,True,True,9,True
+V086,POLLUTION AUX PFAS,7,,high,,high confidence; not re-reviewed,QANR5L16QG97,97,pollution,7,7,rubrique,DEM,,True,True,7,True
+V087,SANTÉ SCOLAIRE,3,6,medium,Changed 6 -> 3 (secondary 6): the main concern is the shortage of health professionals in schools.,"medium/low confidence; re-reviewed by researcher, decision recorded",QANR5L16QG295,295,santé,3,3,rubrique,LIOT,,True,True,3,True
+V088,SITUATION DANS LA BANDE DE GAZA,19,,high,,high confidence; not re-reviewed,QANR5L16QG1905,1905,politique extérieure,19,19,rubrique,RE,,True,True,19,True
+V089,MANIFESTATIONS AGRICOLES,4,1B,high,,high confidence; not re-reviewed,QANR5L16QG1370,1370,agriculture,4,4,rubrique,RN,,True,True,4,True
+V090,SITUATION DES EHPAD,3,13,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1909,1909,établissements de santé,3,3,rubrique,LIOT,,True,True,3,True
+V091,CRISE DU LOGEMENT,14,,high,,high confidence; not re-reviewed,QANR5L16QG1159,1159,logement,14,14,rubrique,HOR,,True,True,14,True
+V092,REMBOURSEMENT DES CURES THERMALES,3,,high,,high confidence; not re-reviewed,QANR5L16QG191,191,assurance maladie maternité,3,3,rubrique,LR,,True,True,3,True
+V093,MOBILISATION DES AGRICULTEURS,19,4,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1545,1545,commerce extérieur,18,19,rubrique,LFI,,True,True,4,False
+V094,BAS SALAIRES ET POUVOIR D'ACHAT,5,1A,high,,high confidence; not re-reviewed,QANR5L16QG1434,1434,pouvoir d'achat,1A,1A,rubrique,LIOT,,False,True,1A,False
+V095,CRISE DU LOGEMENT ÉTUDIANT,14,6,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG1230,1230,logement,14,14,rubrique,SOC,,True,True,14,True
+V096,FRANÇAIS DÉTENUS EN IRAN,19,,high,,high confidence; not re-reviewed,QANR5L16QG1754,1754,politique extérieure,19,19,rubrique,RE,,True,True,19,True
+V097,SITUATION DES THERMES DE PLOMBIÈRES,15,3,medium,,medium/low confidence; re-reviewed by researcher,QANR5L16QG218,218,entreprises,15,15,rubrique,LIOT,,True,True,15,True
+V098,RÉFORME DU MARCHÉ DE L'ÉLECTRICITÉ,8,,high,,high confidence; not re-reviewed,QANR5L16QG1263,1263,énergie et carburants,8,8,rubrique,LR,,True,True,8,True
+V099,RÉFORME DES RETRAITES,13,,high,,high confidence; not re-reviewed,QANR5L16QG566,566,retraites : généralités,13,13,rubrique,GDR,,True,True,13,True
+V100,MODALITÉS DE RÉSILIATION DES CONTRATS ÉNERGÉTIQUES,8,15,high,,high confidence; not re-reviewed,QANR5L16QG439,439,énergie et carburants,8,8,rubrique,HOR,,True,True,8,True

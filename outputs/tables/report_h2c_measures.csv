@@ -1,0 +1,5 @@
+measure,mean_left_left,mean_left_other,D,p_exact,rank_of_210,mean_all_pairs
+"CAP, primary",0.2868,0.3235,0.0367,0.1238,26,0.3102
+"CAP, pensions excluded (S3)",0.3017,0.3212,0.0195,0.281,59,0.3138
+"LDA, dominant topics",0.2558,0.3174,0.0616,0.0238,5,0.3035
+"LDA, topic probabilities",0.1758,0.2378,0.062,0.0048,1,0.2231

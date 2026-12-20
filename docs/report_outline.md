@@ -45,7 +45,7 @@ Parliamentary groups in the 16th legislature share a large common agenda and dif
   - rubriques mapped to 20 CAP-based topics with explicit rules R1–R4;
   - overseas questions coded by substance;
   - territorial status as topic 21.
-- **Validation:** 100 random questions coded blind. The coding was **AI-assisted with researcher review, not independent human coding** (say so explicitly). Results: 86% agreement, κ = 0.85 (0.77–0.91). Law & crime is the least reliable category.
+- **Validation:** 100 random questions coded blind. The coding was done **manually by the researcher** (single coder; corrected 20 Dec 2026, decisions log C11, which supersedes the earlier "AI-assisted" wording). Results: 86% agreement, κ = 0.85 (0.77–0.91). Law & crime is the least reliable category.
 - **Alternative measure, LDA:**
   - spaCy lemmas, nouns and adjectives only, with parliamentary formulas removed;
   - K = 15, chosen by a coherence and stability rule fixed in advance;
@@ -107,7 +107,7 @@ Parliamentary groups in the 16th legislature share a large common agenda and dif
 ## 8 Limitations (≈0.25 pages, bullet-style paragraph)
 - **Power:** only 10 groups, so RQ1 is exploratory.
 - **Clustering:** repeated questions by the same MP aren't modelled.
-- **Classification:** law & crime is the least reliable category, and the validation is AI-assisted.
+- **Classification:** law & crime is the least reliable category, and the validation has a single coder (decisions log C11).
 - **LDA:** wording and agenda are confounded.
 - **Inference:** the sensitivity checks are descriptive (not corrected across specifications).
 - **Scope:** one legislature, cut short by dissolution; the 2023 pension reform dominated it.

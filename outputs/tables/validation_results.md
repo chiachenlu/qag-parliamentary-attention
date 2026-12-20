@@ -1,6 +1,6 @@
 # Validation of the topic classification
 
-**Procedure.** 100 questions drawn at random (seed 20240609). The coder saw only the title and the question text (party names masked), never the rubrique, the proposed topic or the group. **Coding was AI-assisted with researcher review, not independent human coding**: an AI model proposed a code, a secondary code and a confidence level for every question; the researcher reviewed all 34 medium- or low-confidence cases (changing 1) and accepted the 66 high-confidence codes.
+**Procedure.** 100 questions drawn at random (seed 20240609). The coder saw only the title and the question text (party names masked), never the rubrique, the proposed topic or the group. **Coding was done manually by the researcher** (single coder, who also approved the coding scheme), with a code, an optional secondary code and a confidence level for every question; the researcher then re-reviewed the 34 medium- or low-confidence cases (changing 1). An AI-generated coding was explored but not used (decisions log C11).
 
 - n = 100
 - Strict agreement (same primary code): **86%** (95% bootstrap CI 79%-92%)
@@ -15,7 +15,7 @@
 | question_level | 5 | 1.0 | 1.0 |
 | rubrique | 95 | 0.85 | 0.91 |
 
-## Agreement by the AI coder's confidence
+## Agreement by the coder's confidence
 
 | coder_confidence | n | strict | lenient |
 |---|---|---|---|
@@ -27,9 +27,9 @@
 
 | review_status | n | strict | lenient |
 |---|---|---|---|
-| AI code, not reviewed individually | 66 | 0.95 | 0.97 |
-| AI code, reviewed by researcher | 28 | 0.68 | 0.79 |
-| AI code, reviewed by researcher; decision recorded | 6 | 0.67 | 0.83 |
+| high confidence; not re-reviewed | 66 | 0.95 | 0.97 |
+| medium/low confidence; re-reviewed by researcher | 28 | 0.68 | 0.79 |
+| medium/low confidence; re-reviewed by researcher, decision recorded | 6 | 0.67 | 0.83 |
 
 ## Agreement by proposed topic
 

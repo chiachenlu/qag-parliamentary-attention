@@ -9,7 +9,9 @@ Full design: [docs/research_plan.md](docs/research_plan.md) · decisions and exc
 
 ## Status
 - Data, classification (rules R1–R4), validation (κ = 0.85), RQ1, RQ2, supplementary LDA and the CAP–LDA robustness check: **done and approved**.
-- Final report: **draft under review**, not yet shortened. ACM LaTeX source [report/main.tex](report/main.tex) with [report/references.bib](report/references.bib); first Markdown draft [report/report_draft.md](report/report_draft.md); checks of rules, references and wording in [report/verification_notes.md](report/verification_notes.md). Outline: [docs/report_outline.md](docs/report_outline.md).
+- Final report: **author-reviewed version under review**: [report/report_revised.tex](report/report_revised.tex), LaTeX version of the author's text [report/report_revised.md](report/report_revised.md).
+- Earlier revised policy report: [report/policy_report.tex](report/policy_report.tex) (instructor's structure, about 4.5 pages plus references; figures from `src/16`). Details moved out of it are kept in [docs/report_supplement.md](docs/report_supplement.md).
+- Detailed draft (kept for reference): ACM LaTeX source [report/main.tex](report/main.tex) with [report/references.bib](report/references.bib); first Markdown draft [report/report_draft.md](report/report_draft.md); checks of rules, references and wording in [report/verification_notes.md](report/verification_notes.md). Outline: [docs/report_outline.md](docs/report_outline.md).
 
 ## Tested environment
 Tested with **Python 3.13.17 on Windows 11** with the exact package versions pinned in [requirements.txt](requirements.txt)
@@ -52,6 +54,7 @@ python -m venv .venv
 .venv/Scripts/python src/13_lda_supplementary.py    # supplementary LDA (spaCy lemmas cached; ~5 min)
 .venv/Scripts/python src/14_lda_robustness.py       # H1, H2a, H2b (6 pairs), H2c with the LDA measure
 .venv/Scripts/python src/15_lda_model_sensitivity.py # H1 and H2c for all 25 LDA models (~5 min)
+.venv/Scripts/python src/16_report_figures.py        # report figures (outputs/figures/report/) and H2c components; reads saved tables only
 ```
 
 Each script reads only the outputs of earlier steps, so the whole pipeline can be rebuilt from scratch.
@@ -72,16 +75,17 @@ finalproject/
 │   └── processed/      # analysis-ready tables + data_dictionary.md
 ├── classification/     # topic scheme, rubrique mapping, question-level recodes, issue ownership,
 │                       # validation/ (blind sample, coded file, key), LDA labels and CAP-LDA correspondence
-├── docs/               # research plan, decisions log, LDA preprocessing proposal
+├── docs/               # research plan, decisions log, LDA preprocessing proposal, report_supplement.md
 ├── src/                # numbered pipeline scripts
 ├── notebooks/          # project.ipynb: the complete workflow (runs src/ scripts; numbers come from them)
 │                       # build_notebook.py: regenerates the notebook's cells
 ├── outputs/
-│   ├── figures/
+│   ├── figures/        # all figures; report/ holds the three figures of the policy report (src/16)
 │   ├── lda/            # LDA model selection, selected model, topic-word and doc-topic matrices
 │   └── tables/         # every result table (rq1_*, rq2_*, lda_*, validation_*, quality_report.md)
-├── report/             # report draft: main.tex + references.bib (ACM sigconf), report_draft.md, verification_notes.md
-│                       # compile: tectonic -X compile report/main.tex --outdir report/build (build/ is git-ignored)
+├── report/             # policy_report.tex (revised report), main.tex (detailed draft), references.bib (ACM sigconf),
+│                       # report_draft.md, verification_notes.md
+│                       # compile from report/: tectonic -X compile policy_report.tex --outdir build (build/ is git-ignored)
 └── tools/              # make_submission_zip.py
 ```
 

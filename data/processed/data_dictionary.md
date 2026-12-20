@@ -69,7 +69,8 @@ The 2 hand corrections, each with the evidence. This is the only manual data inp
 | File | Description |
 |---|---|
 | `validation_sample_review.csv` | 100 sampled questions: `val_id`, `title`, `question_text` (party names masked), and the empty columns `coder_topic`, `coder_secondary`, `coder_confidence`, `coder_note` |
-| `validation_sample_coded.csv` | **Final coding** (the input to `src/08`): the review columns plus `coder_note` (researcher decisions) and `review_status` (AI code not reviewed individually / reviewed by the researcher / reviewed with a recorded decision) |
+| `validation_sample_original_coding.csv` | The researcher's original manual coding as submitted (renamed from `inspect validation_sample_review_draft.csv`, content unchanged) (`val_id`, `title`, `question_text`, `coder_topic`, `coder_secondary`, `coder_confidence`); record of the validation procedure, not read by any script |
+| `validation_sample_coded.csv` | **Final coding** (the input to `src/08`): the review columns plus `coder_note` (researcher decisions) and `review_status` (high confidence, not re-reviewed / medium or low confidence, re-reviewed by the researcher / re-reviewed with a recorded decision; labels revised 20 Dec 2026, decisions log C11) |
 | `validation_key_DO_NOT_OPEN.csv` | `val_id` → `qag_uid`, `rubrique`, proposed `topic`, `topic_source`, `group` |
 
 `outputs/tables/validation_results.md` (summary) and `validation_scored.csv` (one row per question: proposed and coder codes, `strict`, `lenient`, `strict_s6`) come from `src/08`.

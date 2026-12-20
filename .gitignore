@@ -37,8 +37,6 @@ desktop.ini
 *.log
 
 # --- files that are not part of the project ----------------------------------------
-# working copy of the validation coding, superseded by validation_sample_coded.csv
-classification/validation/inspect validation_sample_review_draft.csv
 # the author's note of intent: kept locally, not part of the repository or the submission
 Note of Intent*.pdf
 # submission archives built by tools/make_submission_zip.py

@@ -8,6 +8,8 @@
 |---|---|
 | `validation_sample_texts.md` | Read the questions here: id, title and the MP's text. Party and group names are masked as [GROUPE] |
 | `validation_sample_review.csv` | Enter your codes here. It opens in Excel with accents intact |
+| `validation_sample_original_coding.csv` | **The researcher's original manual coding**, as submitted on 19 Dec 2026 (submitted as `inspect validation_sample_review_draft.csv`, renamed 20 Dec 2026; content unchanged; SHA-256 `8a21c20d…4610`). Kept as the record of the validation procedure (decisions log C11) |
+| `validation_sample_coded.csv` | Final coding scored by `src/08`: the original coding, the researcher's decision on V087 (6 → 3) and notes on the re-reviewed cases, on the corrected transcript texts |
 | `validation_key_DO_NOT_OPEN.csv` | Rubrique, proposed topic and group for each id. **Don't open it until you have finished coding** |
 
 ## How to code

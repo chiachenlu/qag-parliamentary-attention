@@ -88,9 +88,10 @@ def main() -> None:
     out = ["# Validation of the topic classification", "",
            "**Procedure.** 100 questions drawn at random (seed 20240609). The coder saw only the title and "
            "the question text (party names masked), never the rubrique, the proposed topic or the group. "
-           "**Coding was AI-assisted with researcher review, not independent human coding**: an AI model "
-           "proposed a code, a secondary code and a confidence level for every question; the researcher "
-           "reviewed all 34 medium- or low-confidence cases (changing 1) and accepted the 66 high-confidence codes.", "",
+           "**Coding was done manually by the researcher** (single coder, who also approved the coding scheme), "
+           "with a code, an optional secondary code and a confidence level for every question; the researcher "
+           "then re-reviewed the 34 medium- or low-confidence cases (changing 1). An AI-generated coding was "
+           "explored but not used (decisions log C11).", "",
            f"- n = {len(d)}",
            f"- Strict agreement (same primary code): **{d['strict'].mean():.0%}** "
            f"(95% bootstrap CI {ci['strict'][0]:.0%}-{ci['strict'][1]:.0%})",
@@ -100,7 +101,7 @@ def main() -> None:
            "kappa is imprecise when many topics occur only a few times in 100 questions.",
            f"- Diagnostic only: strict agreement with the S6 alternative coding: {d['strict_s6'].mean():.0%}.", "",
            "## Agreement by source of the proposed code", "", by("topic_source"), "",
-           "## Agreement by the AI coder's confidence", "", by("coder_confidence"), "",
+           "## Agreement by the coder's confidence", "", by("coder_confidence"), "",
            "## Agreement by review status", "", by("review_status"), "",
            "## Agreement by proposed topic", "", md(per_topic), "",
            "## Disagreement pairs (proposed -> coder)", "", md(pairs), "",

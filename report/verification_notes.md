@@ -98,3 +98,90 @@ Figure 1 (`outputs/figures/rq2_residual_heatmap.png`) says "boxes = 11 ownership
 - Figure 2 made full width (it was illegible at column width); Table 1 headings put on two lines; Table 2 columns set ragged-right;
 - `\emergencystretch` set to avoid lines running into the margin. Two overfull lines under 3 pt remain (invisible in print).
 - The unverified Bouma (2009) venue is printed in red in the bibliography, like the other author notes.
+
+## 7. Revised policy report (`report/policy_report.tex`, 20 December 2026)
+
+**Structure.** Rewritten to the instructor's structure (title and abstract; introduction; data and method; results as three findings; limitations; policy takeaway). The standalone theory section was removed; its essential justification is in the introduction. No hypothesis, methodological decision or result was changed. `report/main.tex` and `report/report_draft.md` are kept unchanged as the detailed drafts; the moved material is in `docs/report_supplement.md`.
+
+**Numbers.** Every number in the new report and the supplement was checked against the files in `outputs/` (rq1_results.md, rq2_h2ab_results.md, rq2_h2c.csv, lda_robustness.csv/.md, lda_robustness_h2b.csv, lda/model_selection.csv, validation_results.md, quality_report.md). Points found while checking:
+- The exact LDA H2a permutation p is not saved (the output reports "< 0.001"), so the report gives p < 0.001 for LDA, not 0.0001.
+- Topic 12 (law and crime, 10 of 16) is the weakest validated topic only among topics with at least five sample questions (topic 2 has 1 of 2); the wording says so.
+- CAP D without pension questions (S3) is 0.019513; written as 0.020 (three decimals).
+- The LDA Holm p-values printed as "< 0.001" are 0.0006 (Holm over 6 of the smallest attainable permutation p, 1/10,001).
+
+**H2c components verified separately** (`src/16_report_figures.py`, which asserts that D, p and rank equal those in `rq2_h2c.csv` and `lda_robustness.csv`; written to `outputs/tables/report_h2c_measures.csv`): CAP primary left–left 0.2868, left–other 0.3235, D = 0.0367, p = 0.124, rank 26; CAP S3 0.3017, 0.3212, D = 0.0195, p = 0.281, rank 59; LDA dominant 0.2558, 0.3174, D = 0.0616, p = 0.024, rank 5; LDA probabilities 0.1758, 0.2378, D = 0.0620, p = 0.005, rank 1.
+
+**Software references added to `references.bib`** (checked on 20 December 2026):
+| Key | Checked against | Note |
+|---|---|---|
+| harris2020 (NumPy) | Crossref, doi 10.1038/s41586-020-2649-2 | Nature 585(7825):357–362 |
+| virtanen2020 (SciPy) | Crossref, doi 10.1038/s41592-019-0686-2 | Nature Methods 17(3):261–272 |
+| pedregosa2011 (scikit-learn) | JMLR paper page | 12(85):2825–2830, 2011 |
+| hunter2007 (Matplotlib) | Crossref, doi 10.1109/MCSE.2007.55 | CiSE 9(3):90–95 |
+| mckinney2010 (pandas) | Crossref, doi 10.25080/Majora-92bf1922-00a | SciPy 2010 proceedings, 56–61 |
+| kluyver2016 (Jupyter) | Crossref, doi 10.3233/978-1-61499-649-1-87; OpenAlex | pages 87–90 (confirmed in OpenAlex, §10) |
+| honnibal2020 (spaCy) | DataCite, concept doi 10.5281/zenodo.1212303 | year 2020 follows spaCy's own recommended citation; the DataCite concept record currently shows a later version title. Version 3.8.21 used |
+| pypdf | GitHub repository; PyPI release date of 7.4.2 (19 Dec 2026) | software citation; year = release year of the version used |
+
+**Figure 1 title** changed to "Small groups spread their questions about as widely as large groups" (the difference is not significant; "as widely" alone would overstate equality).
+
+## 8. Author-reviewed version (`report/report_revised.tex`, from `report/report_revised.md`)
+
+**Validation procedure: unresolved conflict.** The author's text says the researcher coded the 100-question sample independently, and that the AI-generated draft was not used. The project records show otherwise:
+- `classification/validation/validation_sample_coded.csv` (the only coded file; the one `src/08` scores) has `review_status` "AI code, not reviewed individually" for 66 rows and "AI code, reviewed by researcher" for 34.
+- It is identical to the AI draft (`inspect validation_sample_review_draft.csv`) except V087 (6 → 3).
+- The blank template `validation_sample_review.csv` has no codes. No other coded file exists in the project.
+- Decisions log C9 records the AI-assisted procedure.
+
+The 86% / κ = 0.85 figures therefore belong to the AI-assisted coding with researcher review, not to an independent manual coding. `src/08` was not rerun, because no different final file exists. The report keeps the record-based description and marks the conflict in red. If a manual coding exists, save it as `validation_sample_coded.csv` (same columns), rerun `src/08_score_validation.py` and update the text.
+
+**Numbers in the author's text** were checked against the outputs; all match.
+- The bootstrap for D resamples questions within groups (`src/12`).
+- "LDA topics correspond closely to CAP immigration and health": purity 0.79 and 0.73 (`lda_results.md`).
+
+**Edits to the author's text:**
+- Validation paragraph, limitations ("manual validation") and AI declaration: see above.
+- Software citations were added to the implementation sentence.
+- Author–year citations were mapped to bibliography keys: Assemblée nationale 2019 = anReglement, 2024a = anFiche63, 2024b = anOpenData; Ipsos et al. 2022 = enef2022; CHES 2019 is cited as ches2019 together with jolly2022.
+- Figure titles from the text were used as captions.
+- Figures 1–3 are full width (0.74\textwidth).
+
+## 9. Correction to §8: provenance of the validation coding (20 December 2026)
+
+**§8 was wrong in part.** It treated the content and labels of `validation_sample_coded.csv` as evidence that the codes were AI-generated. They are not evidence of that:
+- the file matching the spreadsheet the researcher submitted on 19 Dec (`inspect validation_sample_review_draft.csv`) is expected, because it is that spreadsheet plus the V087 decision;
+- §8 called that spreadsheet "the AI draft", an assumption with no support in the file;
+- the `review_status` labels ("AI code, …") and the statement that 66 codes were "accepted without individual review" were written by Claude on 19 Dec, inferred from the confidence column and from the researcher's message;
+- neither the filename nor the file's content records who produced the codes.
+
+**What the AI-assisted description actually rested on** (conversation transcript, 19 Dec):
+- the researcher's message "I have completed an AI-assisted blind coding of the 100-question validation sample";
+- the researcher's instruction, given twice, to "document the validation process as AI-assisted coding with researcher review, rather than independent human coding".
+
+**Researcher's clarification (20 Dec):** the submitted spreadsheet was completed manually by the researcher; an AI-generated coding (ChatGPT) was explored but not submitted or used.
+
+**Records corrected:**
+- decisions log: C9 marked superseded and kept; C11 added;
+- `review_status` labels renamed to describe confidence and re-review only; the earlier labels remain in git history (commit 87ff5fe);
+- `src/08` wording updated and the script rerun: every agreement statistic is unchanged, and only the `review_status` column of `validation_scored.csv` changed;
+- wording corrected in `classification/README.md`, `docs/research_plan.md`, `docs/report_outline.md`, `docs/report_supplement.md`, `data/processed/data_dictionary.md`, `notebooks/build_notebook.py` and `notebooks/project.ipynb` (two Markdown cells and the stored output of cell 18, set to exactly what that cell displays from the new `validation_results.md`; the notebook was not re-executed);
+- `report/report_revised.tex` now uses the author's validation wording.
+
+**Left unchanged as earlier versions:** `report/main.tex`, `report/report_draft.md` and `report/policy_report.tex` still contain the superseded "AI-assisted" description.
+
+**The original spreadsheet** `inspect validation_sample_review_draft.csv` is unchanged. It is git-ignored, so it is not in the repository.
+
+## 10. Final check of `report/report_revised.tex` (20 December 2026)
+
+- **Numbers:** every number in the text, captions and Table 1 was checked against `outputs/`. This includes the LDA pension shares (left groups 8.8–17.5%, others 0.7–7.5%) and the 25-fit counts (H2c p < 0.05 in 16 of 25 fits with dominant topics and 24 of 25 with probabilities, from `lda_model_sensitivity.csv`). No statistical model was rerun.
+- **Jupyter (kluyver2016):** pages 87–90 are now confirmed in OpenAlex (`biblio.first_page`/`last_page`), resolving the §7 note.
+- **Bouma 2009:** the author's own PDF confirms the title and author but gives no venue or pages, and OpenAlex lists no venue. The GSCL 2009 venue and pages 31–40 remain as cited by Lau et al. (2014). This is still unverified.
+- **Original validation spreadsheet:** `classification/validation/inspect validation_sample_review_draft.csv` is no longer git-ignored. It is documented in `classification/validation/README.md` and `data/processed/data_dictionary.md`. SHA-256: 8a21c20d68d7d9bfb3df499843b217454d323cad47bb6bab05825c7a500f4610. Its content is unchanged.
+- **Compilation:** Tectonic 0.17.0, acmart sigconf. 6 pages: the main text runs from page 1 to page 5, and the references start halfway down page 5 and end on page 6. No overfull boxes and no undefined citations or references.
+
+## 11. Final changes before the local commit (20 December 2026)
+
+- **Original coding spreadsheet renamed** to `classification/validation/validation_sample_original_coding.csv`, on the researcher's instruction. Its content is unchanged (SHA-256 8a21c20d68d7d9bfb3df499843b217454d323cad47bb6bab05825c7a500f4610, identical before and after). Sections 8–10 above keep the old name `inspect validation_sample_review_draft.csv` as the historical record.
+- **Bouma 2009 verified** against the scanned table of contents of the proceedings, held by the Deutsche Nationalbibliothek (https://d-nb.info/994608144/04; record found by ISBN 978-3-8233-6511-2 through DNB SRU). The paper starts on p. 31 and the next paper on p. 41, so the pages are 31–40. Volume details are from the same record and Open Library: *Von der Form zur Bedeutung: Texte automatisch verarbeiten / From Form to Meaning: Processing Texts Automatically*, Proceedings of the Biennial GSCL Conference 2009, ed. Chiarcos, Eckart de Castilho and Stede, Gunter Narr, Tübingen. The red note was removed and the publisher, place, editors and ISBN were added.
+- **AI declaration**, on the researcher's instruction: the models are now named, Claude Code (Claude Opus 5.5) and ChatGPT (GPT-6.2), and "verification of official sources" and "assessment of data redistribution licences" were added to the list of assisted activities. The red note on model versions was removed. No other wording was changed.
+- **Still a placeholder:** the GitHub URL.
