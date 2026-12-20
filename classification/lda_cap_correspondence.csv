@@ -1,0 +1,7 @@
+cap_topic,lda_topic,lda_label,purity,correspondence,owner_pairs_assessed,note
+9,15,Immigration,0.79,clear,RN,
+12,9,"Policing, justice & public order",0.76,clear,RN;LR,"narrower than CAP 12: the cross-cutting topics T2 (women, children & victims) and T7 (republic, extremism) also hold CAP-12 questions"
+13,14,Pension reform,0.62,clear but narrower,LFI;GDR;SOC,"pensions are part of CAP 13 (social welfare incl. pensions), but T14 covers pensions only, so this pair is closer to the pension component tested in S3 than to welfare as a whole"
+7,,,0.33,none,,"best candidate T8 (ecological transition & transport) has only 33% environment questions; ECOLO-7 is not assessed"
+5,,,0.36,none,,"best candidate T10 (employment & industry) has only 36% labour questions; LFI-5, GDR-5, SOC-5 are not assessed"
+1B,,,0.18,none,,"no LDA topic corresponds to public finances; LR-1B is not assessed"

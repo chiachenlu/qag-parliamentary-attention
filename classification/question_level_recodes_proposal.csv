@@ -1,0 +1,122 @@
+qag_num,rubrique,title,code,secondary_code,confidence,basis
+10,outre-mer,POUVOIR D'ACHAT OUTRE-MER,1A,,clear,title
+13,outre-mer,SIGNATURE DE LA CONVENTION CANNE,4,,clear,title
+21,outre-mer,ALGUES SARGASSES,7,,clear,title
+32,outre-mer,PRÉCARITÉ ÉTUDIANTE EN POLYNÉSIE,6,13,judgement,title
+40,outre-mer,ACCUEIL DES JEUX DES ÎLES DE L'OCÉAN INDIEN À MAYOTTE,19,23,judgement,text: diplomatic incident with the Comoros
+52,outre-mer,INSÉCURITÉ EN MARTINIQUE,12,,clear,title
+62,outre-mer,AFFECTATION DES ENSEIGNANTS EN OUTRE-MER,6,,clear,title
+89,outre-mer,PROLIFÉRATION DES SARGASSES AUX ANTILLES,7,,clear,title
+103,outre-mer,RENTRÉE SCOLAIRE À LA RÉUNION,6,,clear,title
+129,outre-mer,INSÉCURITÉ EN GUYANE,12,,clear,title
+137,outre-mer,DISPOSITIF GIRARDIN,1B,,clear,title: overseas tax incentive
+159,outre-mer,DROITS DES FONCTIONNAIRES EN POLYNÉSIE,20,,clear,title
+186,outre-mer,DROIT DE GRÈVE,2,5,judgement,text: repression of strikers and activists
+211,outre-mer,CRISE DE L'EAU POTABLE EN GUADELOUPE ET À MAYOTTE,7,21,judgement,title
+286,outre-mer,RETOUR DE LA FRANCE AU CAPITAL DE LA BANQUE DE DÉVELOPPEMENT DES CARAÏBES,19,1B,judgement,title
+315,outre-mer,SITUATION À MAYOTTE,12,9,judgement,"text: riots, attacks on schools"
+320,outre-mer,GÉOTHERMIE EN GUADELOUPE,8,,clear,title
+321,outre-mer,VICTIMES DES INTEMPÉRIES EN POLYNÉSIE,15,,clear,title: disaster relief (CAP 1523)
+349,outre-mer,SOUTIEN AUX OUTRE-MER,1A,13,judgement,"text: cost of living, poverty"
+364,outre-mer,INSÉCURITÉ À MAYOTTE,12,9,clear,title
+371,outre-mer,COÛT DE LA VIE OUTRE-MER,1A,,clear,title
+379,outre-mer,NON-LIEU REQUIS DANS L'AFFAIRE DU CHLORDÉCONE,7,3,judgement,title: pesticide pollution
+399,outre-mer,AVENIR DE LA NOUVELLE-CALÉDONIE,21,,clear,title
+408,outre-mer,VIE CHÈRE EN OUTRE-MER,1A,,clear,title
+433,outre-mer,COMMANDE PUBLIQUE OUTRE-MER,15,20,judgement,title
+435,outre-mer,CHLORDÉCONE AUX ANTILLES FRANÇAISES,7,3,judgement,title
+467,outre-mer,EFFETS DE LA RÉFORME DES RETRAITES DANS LES OUTRE-MER,13,,clear,title
+490,outre-mer,RÉFORME DES RETRAITES EN OUTRE-MER,13,,clear,title
+493,outre-mer,RÉFORME DES RETRAITES EN OUTRE-MER,13,,clear,title
+494,(missing),POLLUTION DES PLAGES PAR DES BILLES DE PLASTIQUE,7,,clear,title
+521,outre-mer,RÉFORME DES RETRAITES,13,,clear,title
+527,outre-mer,RÉFORME DES RETRAITES,13,,clear,title
+547,outre-mer,PRIX DES CARBURANTS AUX ANTILLES,8,,clear,title
+601,outre-mer,SYSTÈME HOSPITALIER EN GUYANE,3,,clear,title
+629,outre-mer,SYNDICAT DE LA MAGISTRATURE À MAYOTTE,12,,clear,title
+644,(missing),LUTTE CONTRE LES DÉSERTS MÉDICAUX,3,,clear,title
+656,outre-mer,MÉDECINE TRADITIONNELLE EN POLYNÉSIE,3,,clear,title
+683,(missing),RÉFORME DES RETRAITES,13,,clear,title
+690,outre-mer,FILIÈRE DE LA BANANE AUX ANTILLES,4,,clear,title
+715,outre-mer,CRISE DE L'EAU À MAYOTTE,7,21,judgement,title
+745,outre-mer,BOUCLIER QUALITÉ PRIX À LA RÉUNION,1A,,clear,title
+778,outre-mer,DYSFONCTIONNEMENTS DE LA JUSTICE EN OUTRE-MER,12,,clear,title
+783,outre-mer,SITUATION À MAYOTTE,9,19,judgement,text: the Comoros refuse to readmit their nationals
+784,outre-mer,SITUATION À MAYOTTE,9,12,judgement,text: Operation Wuambushu (removals of irregular migrants)
+786,outre-mer,OPÉRATION WUAMBUSHU À MAYOTTE,9,19,judgement,title
+793,outre-mer,SITUATION À MAYOTTE,9,12,judgement,text: violence attributed to irregular immigration
+808,(missing),ACCÈS AU LOGEMENT SOCIAL POUR LES FEMMES EN COURS DE DIVORCE,14,2,clear,title
+821,outre-mer,OPÉRATION WUAMBUSHU,9,12,judgement,title
+822,outre-mer,CONTINUITÉ TERRITORIALE,10,21,judgement,title: transport-cost subsidies
+839,outre-mer,PRIX DES BILLETS D'AVION OUTRE-MER,10,,clear,title
+855,outre-mer,VISTE DE LA PREMIÈRE MINISTRE À LA RÉUNION,20,21,judgement,text: criticism of the visit
+857,outre-mer,PRIX DES BILLETS D'AVION EN OUTRE-MER,10,,clear,title
+872,outre-mer,DÉCLASSIFICATION DES ARCHIVES CONCERNANT LES ÉMEUTES DE 1967 EN GUADELOUPE,2,20,judgement,title: access to government information
+929,outre-mer,NAVIGATION AÉRIENNE EN POLYNÉSIE,10,,judgement,title
+942,outre-mer,DÉTENUS ATTEINTS DE TROUBLES PSYCHIATRIQUES EN OUTRE-MER,12,3,clear,title
+979,outre-mer,AMÉNAGEMENT DU TERRITOIRE DE LA GUYANE,14,21,judgement,title
+987,(missing),RELOCALISATION DE LA PRODUCTION DE MÉDICAMENTS,3,1A,judgement,title
+997,outre-mer,CRISE DU LOGEMENT À LA RÉUNION,14,,clear,title
+1004,outre-mer,POLITIQUE ULTRAMARINE DU GOUVERNEMENT,21,13,judgement,text: general overseas policy and precarity
+1029,outre-mer,RETRAITÉS DE LA FONCTION PUBLIQUE OUTRE-MER,13,,clear,title
+1081,outre-mer,OFFRE DE SOINS EN GUYANE,3,,clear,title
+1114,outre-mer,BLESSÉS DE GUERRE VENANT DE POLYNÉSIE,16,,clear,title
+1136,outre-mer,SITUATION À MAYOTTE,7,21,judgement,text: drinking-water shortage
+1143,(missing),RÉUSSITE DE LA COUPE DU MONDE DE RUGBY,23,,clear,title
+1152,outre-mer,LIQUIDATION D'AIR GUYANE,10,,clear,title
+1155,outre-mer,PÉNURIE D'EAU À MAYOTTE,7,21,judgement,title
+1200,outre-mer,ACCÈS À L'EAU EN GUADELOUPE,7,21,judgement,title
+1217,outre-mer,NICHES FISCALES DANS LES OUTRE-MER,1B,,clear,title
+1222,outre-mer,ACCÈS À L'EAU POTABLE DANS LES OUTRE-MER,7,21,judgement,title
+1223,outre-mer,SITUATION EN NOUVELLE-CALÉDONIE,1A,21,judgement,text: collapse of the nickel industry
+1238,outre-mer,ACCÈS À L'EAU À LA RÉUNION,7,21,judgement,title
+1270,outre-mer,ACCÈS À L'EAU EN GUADELOUPE,7,21,judgement,title
+1271,outre-mer,STOCKAGE DE DÉCHETS RADIOACTIFS EN POLYNÉSIE,7,16,judgement,title: legacy of nuclear tests
+1301,(missing),SOUTIEN AUX TPE ET AUX PME DE LA RÉUNION,15,,clear,title
+1306,outre-mer,REVALORISATION DU RÉGIME SPÉCIFIQUE D'APPROVISIONNEMENT EN OUTRE-MER,1A,4,judgement,title
+1307,outre-mer,FONDS SPÉCIAL POUR LES OUTRE-MER,15,,clear,text: storm damage and disaster recognition
+1338,outre-mer,AVENIR INSTITUTIONNEL DE LA NOUVELLE-CALÉDONIE,21,,clear,title
+1359,outre-mer,DÉSENCLAVEMENT DE WALLIS-ET-FUTUNA,10,21,judgement,title
+1361,outre-mer,PROJET DE COMMUNAUTÉ D'ARCHIPEL DES ÎLES MARQUISES,21,,clear,title
+1362,outre-mer,CONTINUITÉ TERRITORIALE EN OUTRE-MER,10,21,judgement,title
+1367,outre-mer,AIDE AU RETOUR DANS LES OUTRE-MER,21,1B,judgement,text: budget article on mobility aid
+1398,outre-mer,EXTINCTION DE L'INDEMNITÉ TEMPORAIRE DE RETRAITE,13,,clear,title
+1413,(missing),ACCORD FRANCO-ALGÉRIEN DU 27 DÉCEMBRE 1968,9,19,clear,title: 1968 agreement on Algerian nationals' entry and residence
+1420,outre-mer,LÉGISLATION SUR LES ARMES ET MUNITIONS À SAINT-PIERRE-ET-MIQUELON,12,,clear,title
+1425,outre-mer,ENJEUX DU CHANGEMENT CLIMATIQUE OUTRE-MER,7,,clear,title
+1505,outre-mer,ACTION DU GOUVERNEMENT DANS LES TERRITOIRES ULTRAMARINS,21,,judgement,text: general overseas policy
+1554,outre-mer,AVENIR CONSTITUTIONNEL DE LA GUYANE,21,,clear,title
+1567,(missing),SITUATION DES USINES DE NICKEL EN NOUVELLE-CALÉDONIE,1A,21,judgement,title
+1576,outre-mer,SITUATION À MAYOTTE,9,12,judgement,text: insecurity and irregular immigration after Wuambushu
+1579,outre-mer,SITUATION À MAYOTTE,9,12,judgement,"text: 'migration, security and social crisis'"
+1581,outre-mer,SITUATION À MAYOTTE,12,9,judgement,text: violence and security
+1608,(missing),DÉCLARATIONS DU PRÉSIDENT DE LA RÉPUBLIQUE SUR LA GUERRE EN UKRAINE,19,,clear,title
+1615,outre-mer,SITUATION À MAYOTTE,9,,clear,text: migrant smuggling routes
+1639,outre-mer,AUGMENTATION DES COÛTS DE L'ÉNERGIE À LA RÉUNION,8,,clear,title
+1645,outre-mer,BUDGET DES OUTRE-MER,1B,,clear,title
+1676,outre-mer,PRESCRIPTION TRENTENAIRE DANS LES OUTRE-MER,21,12,judgement,text: land-ownership law
+1731,outre-mer,PRISE EN CHARGE DES CANCERS EN MARTINIQUE,3,,clear,title
+1759,outre-mer,RÉFORME DE L'OCTROI DE MER,1B,,clear,title: overseas import tax
+1777,outre-mer,INSÉCURITÉ EN GUYANE,12,,clear,title
+1782,(missing),AGRESSION D'UN BRANCARDIER DU CENTRE HOSPITALIER DE CHALLANS,12,3,judgement,title
+1798,outre-mer,PROJET DE LOI SUR LA FIN DE VIE,3,,clear,title
+1803,outre-mer,FIXATION DU PRIX DE LA CANNE À SUCRE,4,,clear,title
+1829,outre-mer,DESSERTE AÉRIENNE DE MAYOTTE,10,,clear,title
+1830,outre-mer,SITUATION EN NOUVELLE-CALÉDONIE,21,,clear,text: constitutional reform of the electorate
+1831,outre-mer,SITUATION EN NOUVELLE-CALÉDONIE,21,12,judgement,text: riots
+1832,outre-mer,SITUATION EN NOUVELLE-CALÉDONIE,21,12,judgement,text: riots and police
+1833,outre-mer,SITUATION EN NOUVELLE-CALÉDONIE,21,12,judgement,text: civil peace and accords
+1845,outre-mer,ÉPIDÉMIES DE CHOLÉRA À MAYOTTE ET DE LEPTOSPIROSE À LA RÉUNION,3,,clear,title
+1848,outre-mer,SITUATION EN NOUVELLE-CALÉDONIE,21,12,judgement,text: constitutional reform and deaths
+1849,(missing),JOP DE PARIS 2024,23,,clear,title
+1851,outre-mer,PROPRIÉTÉ FONCIÈRE OUTRE-MER,14,21,judgement,text: land ownership and housing law
+1854,outre-mer,TARIF DES TRANSPORTS AÉRIENS VERS L'OUTRE-MER,10,,clear,title
+1857,outre-mer,SITUATION EN NOUVELLE-CALÉDONIE,21,,clear,text: political dialogue
+1858,outre-mer,SITUATION EN NOUVELLE-CALÉDONIE,21,,clear,text: constitutional reform of the electorate
+1863,outre-mer,APPROVISIONNEMENT DE WALLIS-ET-FUTUNA,21,10,judgement,title
+1864,outre-mer,SITUATION EN NOUVELLE-CALÉDONIE,21,12,judgement,text: constitutional reform and deaths
+1865,outre-mer,SITUATION EN NOUVELLE-CALÉDONIE,21,12,judgement,text: riots and lawless zones
+1896,outre-mer,ENCLAVEMENT DES COMMUNES DE GUYANE,10,21,judgement,title
+1902,outre-mer,SITUATION EN NOUVELLE-CALÉDONIE,21,,clear,text: colonial question and reform
+1908,outre-mer,SITUATION EN NOUVELLE-CALÉDONIE,21,,clear,text: mediation mission
+1938,outre-mer,CALCUL DE LA PENSION CIVILE EN POLYNÉSIE FRANÇAISE,13,,clear,title

@@ -1,0 +1,158 @@
+rubrique,code,alt_code,rule,confidence,note
+politique extérieure,19,19,R1 label,clear,
+outre-mer,RECODE,RECODE,R3 question level,recode,"Territorial label, not a policy area: each question coded by substance in question_level_recodes_proposal.csv"
+(missing),RECODE,RECODE,R3 question level,recode,No rubrique: each question coded from its title in question_level_recodes_proposal.csv
+retraites : généralités,13,13,R1 label,clear,CAP 1303 Elderly Assistance includes government pensions
+énergie et carburants,8,8,R1 label,clear,CAP 803 includes oil and gas prices
+agriculture,4,4,R1 label,clear,
+sécurité des biens et des personnes,12,15,R1 label,clear,"R1: label = public safety. Titles: crime, insecurity and public order (~44 of 57); civil protection, firefighters and wildfires (~11; CAP does not name firefighting; nearest 1523 Disaster Relief = 15); 1 health title (indexing error). Reviewed: crime/public order is the clear majority (~44 of 57), so whole-rubrique alternative 15 is not used in S6; misfiled civil-protection questions are captured by the validation sample"
+enseignement,6,6,R1 label,clear,
+ordre public,12,12,R1 label,clear,"public order, demonstrations (e.g. Sainte-Soline)"
+établissements de santé,3,3,R1 label,clear,
+immigration,9,9,R1 label,clear,
+pouvoir d'achat,1A,1A,R1 label,clear,"CAP 101: inflation, cost of living, prices"
+industrie,1A,15,R1 label,clear,"R1: CAP 108 Industrial Policy (Macroeconomics), confirmed in the codebook. Titles: reindustrialisation and sovereignty (~18), plant closures and firm rescues (~15), energy costs for industry (3)"
+santé,3,3,R1 label,clear,
+entreprises,15,8,R1 label,clear,business; several questions on energy aid to firms (alternative 8)
+logement,14,14,R1 label,clear,
+finances publiques,1B,1B,R1 label,clear,"budget, public debt, windfall-profit taxes"
+climat,7,7,R1 label,clear,CAP 705 includes climate change
+enfants,12,13,R2 modal substance,judgement,"R2: modal substance = child protection (ASE) and violence against children (12 of 25 titles); CAP 1208 Family Issues (""child welfare"") and 1207 Child Abuse are under Law and Crime. Childcare (4 titles) is CAP 1308 (13). Changed from 13 after codebook check"
+justice,12,12,R1 label,clear,courts and the justice system
+professions de santé,3,3,R2 modal substance,clear,
+catastrophes naturelles,15,7,R1 label,clear,R1: CAP 1523 Disaster Relief (Domestic Commerce)
+discriminations,2,2,R1 label,clear,"antisemitism, racism, LGBT+ rights"
+femmes,12,2,R2 modal substance,judgement,R2: modal substance = violence against women and femicides (11 of 22 titles); CAP places domestic violence in 1208 (Law and Crime). Gender equality (CAP 202) is the alternative. Changed from 2 after codebook check
+chômage,5,13,R1 label,clear,R1: CAP 503 Employee Benefits explicitly includes government unemployment insurance
+Gouvernement,20,20,R1 label,clear,
+Union européenne,19,19,R1 label,clear,
+terrorisme,12,19,R1 label,judgement,domestic counter-terrorism; international terrorism would be 19
+police,12,12,R1 label,clear,
+médecine,3,3,R1 label,clear,
+laïcité,2,6,R1 label,judgement,secularism and religious signs at school; alternative 6
+commerce et artisanat,15,15,R1 label,clear,
+transports ferroviaires,10,10,R1 label,clear,
+produits dangereux,7,7,R1 label,clear,"pesticides, PFAS, toxic waste"
+jeunes,13,6,R2 modal substance,judgement,"R2: no modal policy area (national service SNU 5 of 14 titles, youth precarity 3, screens/education 3); CAP has no national-service code, youth organisations are 1305 (Social Welfare)"
+enseignement technique et professionnel,6,6,R1 label,clear,
+eau et assainissement,7,21,R1 label,judgement,DEVIATION D4: CAP 2104 Water Resources is under Public Lands (21); kept in 7 so that 21 stays a territorial-status category
+personnes handicapées,13,13,R2 modal substance,clear,CAP 1304 disability assistance
+pharmacie et médicaments,3,3,R1 label,clear,
+élus,12,20,R2 modal substance,judgement,R2: modal substance = violence and threats against elected officials (10 of 13 titles). Changed from 20
+emploi et activité,5,5,R1 label,clear,
+enseignement supérieur,6,6,R1 label,clear,
+aquaculture et pêche professionnelle,4,4,R1 label,clear,CAP Agriculture includes fisheries
+transports,10,10,R1 label,clear,
+sports,23,15,R1 label,judgement,DEVIATION D3: CAP 1526 Sports Regulation is under Domestic Commerce (15); kept with culture in 23 (see topic_scheme)
+environnement,7,7,R1 label,clear,
+collectivités territoriales,20,20,R2 modal substance,clear,R2: CAP 2001 Intergovernmental Relations. Questions on the status or autonomy of a named territory (e.g. Corsica) are moved to 21 by the territorial-status rule R4
+numérique,17,17,R1 label,clear,
+lieux de privation de liberté,12,12,R1 label,clear,prisons
+étrangers,9,12,R2 modal substance,judgement,expulsion of foreign offenders: immigration / crime overlap; alternative 12
+ruralité,14,20,R1 label,judgement,rural development plans; alternative 20
+maladies,3,3,R1 label,clear,
+logement : aides et prêts,14,14,R1 label,clear,
+pollution,7,7,R1 label,clear,
+personnes âgées,13,13,R2 modal substance,clear,
+pauvreté,13,13,R1 label,clear,
+élevage,4,4,R1 label,clear,
+drogue,12,12,R1 label,clear,
+enseignement maternel et primaire,6,6,R1 label,clear,
+harcèlement,6,12,R1 label,judgement,school bullying and cyberbullying
+fin de vie et soins palliatifs,3,3,R1 label,clear,
+institutions sociales et médico sociales,3,13,R1 label,judgement,care homes (EHPAD): CAP 334 long-term care; alternative 13
+audiovisuel et communication,23,17,R1 label,judgement,DEVIATION D3: CAP 1707 Broadcast is under Technology (17); kept with culture/media in 23
+associations et fondations,13,5,R2 modal substance,judgement,voluntary sector
+sécurité sociale,13,3,R1 label,judgement,"social fraud, reimbursements; alternative 3"
+politique économique,1A,1A,R1 label,clear,
+handicapés,13,13,R2 modal substance,clear,
+fonctionnaires et agents publics,20,20,R2 modal substance,clear,civil service
+presse et livres,23,17,R1 label,judgement,DEVIATION D3: CAP 1707 Broadcast covers published media (17); kept with culture/media in 23
+services publics,20,20,R1 label,clear,
+dépendance,3,13,R1 label,judgement,care homes and carers: CAP 334 long-term care; alternative 13
+interruption volontaire de grossesse,2,3,R1 label,clear,R1: CAP 208 Right to Privacy explicitly includes abortion rights
+aide aux victimes,12,13,R1 label,judgement,
+automobiles,10,10,R1 label,clear,
+transports routiers,10,10,R1 label,clear,
+transports urbains,10,10,R1 label,clear,
+impôts et taxes,1B,1B,R1 label,clear,
+commerce extérieur,18,4,R1 label,judgement,3 of 5 questions are about farmers' protests (alternative 4)
+"crimes, délits et contraventions",12,12,R1 label,clear,
+banques et établissements financiers,15,15,R1 label,clear,
+défense,16,16,R1 label,clear,
+arts et spectacles,23,23,R1 label,clear,
+accidents du travail et maladies professionnelles,5,5,R1 label,clear,
+Internet,17,17,R1 label,clear,
+aménagement du territoire,14,20,R1 label,judgement,
+action humanitaire,19,19,R1 label,clear,
+sectes et sociétés secrètes,12,2,R1 label,judgement,
+voirie,10,10,R1 label,clear,
+animaux,4,7,R1 label,judgement,"animal welfare, wolves; alternative 7"
+retraites : régimes autonomes et spéciaux,13,13,R1 label,clear,
+partis et mouvements politiques,20,20,R2 modal substance,clear,
+impôts locaux,1B,1B,R1 label,clear,
+enseignement secondaire,6,6,R1 label,clear,
+mer et littoral,7,10,R1 label,judgement,
+sécurité routière,10,10,R1 label,clear,
+urbanisme,14,14,R1 label,clear,
+élections et référendums,20,20,R1 label,clear,
+ministères et secrétariats d'État,20,20,R1 label,clear,
+"examens, concours et diplômes",6,6,R1 label,clear,
+papiers d'identité,20,20,R1 label,clear,
+religions et cultes,2,12,R1 label,judgement,"R1: label = religion (CAP 207 religious freedom). All 3 titles are about fighting radical Islamism, so 12 is the alternative; kept at 2 because R1 codes the label, not the content"
+égalité des sexes et parité,2,2,R1 label,clear,
+biodiversité,7,7,R1 label,clear,
+anciens combattants et victimes de guerre,16,16,R2 modal substance,clear,
+syndicats,5,5,R2 modal substance,clear,
+État,20,20,R1 label,clear,
+espace et politique spatiale,17,17,R1 label,clear,
+consommation,15,1A,R1 label,judgement,consumer protection
+démographie,13,13,R1 label,clear,
+armes,19,16,R1 label,judgement,"arms exports to Israel, ICC"
+travail,5,5,R1 label,clear,
+recherche et innovation,17,17,R1 label,clear,
+assurance maladie maternité,3,3,R1 label,clear,
+transports aériens,10,10,R1 label,clear,
+enseignement privé,6,6,R1 label,clear,
+communes,20,20,R2 modal substance,clear,
+cycles et motocycles,10,10,R1 label,clear,
+culture,23,23,R1 label,clear,
+départements,20,20,R2 modal substance,clear,
+famille,12,13,R1 label,judgement,R1: CAP 1208 Family Issues is under Law and Crime; both titles concern parental responsibility after the 2023 riots. Changed from 13
+langue française,23,23,R1 label,clear,
+hôtellerie et restauration,15,15,R1 label,clear,
+gendarmerie,12,12,R1 label,clear,
+postes,20,20,R1 label,clear,postal service
+professions et activités immobilières,14,14,R2 modal substance,clear,the 2 questions are a prison project and overseas students: probable indexing errors
+prestations familiales,13,13,R1 label,clear,
+retraites : fonctionnaires civils et militaires,13,13,R1 label,clear,
+nouvelles technologies,17,17,R1 label,clear,
+retraites : régime général,13,13,R1 label,clear,
+chasse et pêche,7,4,R1 label,judgement,
+chambres consulaires,15,15,R1 label,clear,
+assurances,15,15,R1 label,clear,
+contraception,3,3,R1 label,clear,
+"cours d'eau, étangs et lacs",7,7,R1 label,clear,
+déchets,7,7,R1 label,clear,
+"décorations, insignes et emblèmes",20,19,R1 label,judgement,the single question is about an attack in Dublin: probable indexing error
+enseignements artistiques,23,23,R1 label,clear,
+mort et décès,3,3,R1 label,clear,
+frontaliers,5,5,R2 modal substance,clear,
+gens du voyage,12,14,R2 modal substance,judgement,
+fonction publique de l'État,20,20,R1 label,clear,
+formation professionnelle et apprentissage,5,5,R1 label,clear,
+impôt sur les sociétés,1B,1B,R1 label,clear,
+cérémonies publiques et fêtes légales,20,19,R1 label,judgement,
+organisations internationales,19,19,R1 label,clear,
+professions et activités sociales,13,5,R2 modal substance,judgement,home-help workers
+patrimoine culturel,23,23,R1 label,clear,"R1: culture. The single question (Corsica constitutional future) is moved to 21 by rule R4, not by a hand correction"
+sang et organes humains,3,3,R1 label,clear,
+secteur public,15,8,R1 label,judgement,EDF nationalisation; alternative 8
+taxe sur la valeur ajoutée,1B,1B,R1 label,clear,
+réfugiés et apatrides,9,9,R2 modal substance,clear,
+travailleurs indépendants et autoentrepreneurs,5,5,R2 modal substance,clear,
+télécommunications,17,17,R1 label,clear,
+Parlement,20,20,R1 label,clear,
+administration,20,20,R1 label,clear,
+droits fondamentaux,2,2,R1 label,clear,
+politique sociale,13,13,R1 label,clear,

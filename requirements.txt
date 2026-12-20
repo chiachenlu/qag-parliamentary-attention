@@ -1,0 +1,19 @@
+# Python 3.13. Versions pinned to the environment the pipeline was run with.
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+joblib==1.6.0           # saves the selected LDA model (installed with scikit-learn)
+matplotlib==3.11.2
+pypdf==7.4.2            # reads the survey reports in src/09
+
+# Supplementary LDA (French lemmatisation)
+spacy==3.8.21
+fr_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/fr_core_news_sm-3.8.0/fr_core_news_sm-3.8.0-py3-none-any.whl
+
+# Notebook (notebooks/project.ipynb): open, execute and save outputs
+jupyter==1.1.1
+ipykernel==7.4.0
+nbformat==5.11.1
+nbclient==0.11.0
+nbconvert==7.18.0

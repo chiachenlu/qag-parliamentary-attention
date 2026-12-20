@@ -1,0 +1,11 @@
+group,group_ref,group_name,position_politique,left_bloc,size_start,size_class,n_questions
+RE,PO800538,Renaissance,Majoritaire,False,172,large,346
+RN,PO800520,Rassemblement National,Opposition,False,89,large,277
+LFI,PO800490,La France insoumise - Nouvelle Union Populaire écologique et sociale,Opposition,True,75,large,278
+LR,PO800508,Les Républicains,Opposition,False,62,large,208
+DEM,PO800484,Démocrate (MoDem et Indépendants),Minoritaire,False,48,large,138
+SOC,PO800496,Socialistes et apparentés (membre de l’intergroupe NUPES),Opposition,True,31,small,136
+HOR,PO800514,Horizons et apparentés,Minoritaire,False,30,small,135
+ECOLO,PO800526,Écologiste - NUPES,Opposition,True,23,small,137
+GDR,PO800502,Gauche démocrate et républicaine - NUPES,Opposition,True,22,small,137
+LIOT,PO800532,"Libertés, Indépendants, Outre-mer et Territoires",Opposition,False,16,small,134

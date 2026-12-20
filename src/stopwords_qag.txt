@@ -1,0 +1,55 @@
+# Parliamentary formulas removed before LDA (lemmatised, lower case). One word per line.
+# Proposed in docs/lda_preprocessing_proposal.md, step 5. Lines starting with # are ignored.
+# --- forms of address and roles
+madame
+monsieur
+mesdames
+messieurs
+ministre
+premier
+première
+président
+présidente
+secrétaire
+état
+gouvernement
+collègue
+cher
+chère
+député
+députée
+assemblée
+hémicycle
+mme
+question
+réponse
+# --- group and party names (topics, not party signatures)
+lfi
+nupes
+insoumis
+insoumise
+rn
+rassemblement
+républicain
+républicains
+lr
+renaissance
+modem
+démocrate
+horizons
+liot
+socialiste
+écologiste
+communiste
+gdr
+groupe
+apparenté
+# --- time fillers
+aujourd'hui
+hier
+demain
+année
+an
+jour
+fois
+semaine

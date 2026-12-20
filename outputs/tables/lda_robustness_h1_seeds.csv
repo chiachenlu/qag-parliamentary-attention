@@ -1,0 +1,11 @@
+seed,measure,T_normalised,p_split,rho,p_rho
+1,LDA dominant,0.0029,0.4246,0.2606,0.2349
+1,LDA probabilities,0.0035,0.2897,0.3333,0.1744
+2,LDA dominant,0.0027,0.4365,0.2606,0.2349
+2,LDA probabilities,0.0038,0.2778,0.3333,0.1744
+3,LDA dominant,0.0031,0.4206,0.2606,0.2349
+3,LDA probabilities,0.0037,0.2778,0.3333,0.1744
+4,LDA dominant,0.0029,0.4286,0.2606,0.2349
+4,LDA probabilities,0.0037,0.2698,0.3818,0.1394
+5,LDA dominant,0.0029,0.4246,0.2606,0.2349
+5,LDA probabilities,0.0037,0.2698,0.3818,0.1394
